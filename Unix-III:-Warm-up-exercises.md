@@ -115,4 +115,4 @@ How many regions per chromosome were targeted? Make sure to order the data showi
 
 ***
 
-_Developed by Marcela Dávila, 2010._
+_Developed by Marcela Dávila, 2018._
