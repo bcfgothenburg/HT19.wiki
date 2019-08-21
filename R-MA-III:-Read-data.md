@@ -46,3 +46,22 @@ readdir <- system.file("extdata", package = "estrogen")
     the arguments.
 
 <!-- end list -->
+
+7.  Take a look your targets object to learn what information is
+    included.
+
+<!-- end list -->
+
+8.  We will now read all the data into R. Since we work with Affymetrix
+    data we use the <!--`ReadAffy()` function from the `affy` package or-->
+    `read.celfiles()` in the `oligo` package.
+      - Read in the data using the `affy::ReadAffy()` or
+        `oligo::read.celfiles()` function, and store it in an object
+        called `rawData`. You will need to input a vector of filenames
+        (using the filenames argument) and a path to the data files
+        (using the celfile.path argument). By default the samples get
+        the same names as the data files, but since you have a sample
+        name vector in the targets data frame you can use this together
+        with the sampleNames argument to give the samples proper names.
+
+<!-- end list -->
