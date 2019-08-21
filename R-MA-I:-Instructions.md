@@ -13,3 +13,7 @@ your code.
 Upload your report in CANVAS by 20th October
 
 Good Luck\!
+
+***
+### Next: [Install and load packages](https://github.com/bcfgothenburg/HT19/wiki/R-MA-II:-Install-and-load-packages) 
+### Home: [Gene expression analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R) 
