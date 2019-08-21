@@ -1,0 +1,37 @@
+The first data that we will work with is from an experiment on MCF7
+breast cancer cells using Affymetrix HGU95av2 arrays, where the aim is
+to study which genes respond to estrogen (and also which ones respond
+early and late, although we will not look at that aspect today).
+
+1.  For this lab we need the packages `limma`, `affy`, `oligo`,
+    `annotate`, `estrogen`, `gplots` and `hgu95av2.db`. They contain
+    functions and data that we will use. All except `gplots` are
+    [bioconductor](https://www.bioconductor.org/) packages. `gplots` is
+    available on CRAN. Install the packages using the following code:
+
+<!-- end list -->
+
+``` r
+install.packages("gplots")
+```
+
+For R versions from 3.5.0:
+
+``` r
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install(c("estrogen", "limma", "affy","oligo","annotate","hgu95av2.db"))
+```
+
+For older R versions Bioconductor packages are installed with:
+
+``` r
+source("https://bioconductor.org/biocLite.R")
+biocLite(c("estrogen", "limma","affy", "oligo","annotate","hgu95av2.db"))
+```
+
+2.  Load all the packages using the function `library()`.
+
+<!-- end list -->
+
