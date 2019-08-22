@@ -27,3 +27,19 @@ normalize and background arguments, and you will still get an
         suitable titles to the two plots.
     * At the top of the plot window in RStudio there is a button called Export that you can use to save your plots.
     * **Add the boxplots of both your data sets (with and without background correction and/or normalization) to your report.**
+
+3.  The `plotMDS()` function makes MDS plots. It can read
+    `ExpressionSet` objects so you don’t need to use the `exprs()`
+    function here.
+      - Use the `plotMDS()` to create one MDS plot for each of your two
+        ExpressionSet objects
+      - **Include the two MDSplots in your report.**
+
+4.  **Write a comment in your report about the differences you can see
+    before and after normalization and background correction.**
+
+
+***
+### Next: [Annotation](https://github.com/bcfgothenburg/HT19/wiki/R-MA-V:-Annotation) 
+### Previous: [Read data](https://github.com/bcfgothenburg/HT19/wiki/R-MA-III:-Read-data)  
+### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R) 
