@@ -27,3 +27,8 @@ data\!
 5.  Finally use the `eBayes()` function to calculate moderated
     t-statistics for each of the linear models and store the results in
     a variable.
+
+***
+### Next: [Results](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VII:-Results)  
+### Previous: [Annotation](https://github.com/bcfgothenburg/HT19/wiki/R-MA-V:-Annotation)  
+### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
