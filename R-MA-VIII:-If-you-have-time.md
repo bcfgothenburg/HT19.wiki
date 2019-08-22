@@ -50,3 +50,22 @@ comparisons.
 y0:
 
 <!-- end list -->
+
+``` r
+neg95 <- apply(y$E[y$genes$ControlType==-1,],2,function(x) quantile(x,p=0.95))
+cutoff <- matrix(1.1*neg95,nrow(y),ncol(y),byrow=TRUE)
+isexpr <- rowSums(y$E > cutoff) >= 4
+y0 <- y[y$genes$ControlType==0 & isexpr,] 
+```
+
+
+The last row tells R to keep probes with control type 0 (that is, the
+regular probes) and that are expressed above background (with a TRUE
+value in the isexprs vector).
+
+9.  In this study we have four different groups: the saline group and
+    the three levels of corn oil. The following code creates a design
+    matrix with saline as reference (intercept). Saline is put as a
+    reference simply by putting it first when inputting the levels. Run
+    one line at a time and try to figure out what happens in each step
+    before doing the next one:
