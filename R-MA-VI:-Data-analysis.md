@@ -14,6 +14,8 @@ data\!
         design <- model.matrix(~ 0 + ... )
     2.  Change the column names of the design matrix to Absent and
         Present:
+    <!-- end list -->
+        colnames(design) <- c( ... )
 2.  Create a contrast matrix with the `makeContrasts()` function. You
     only need to create one contrast, Present-Absent, in this case.
 3.  Fit the linear models with the `lmFit()` functions using your
