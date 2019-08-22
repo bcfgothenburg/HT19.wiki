@@ -8,7 +8,7 @@ what part of the results we want you to hand in.
 
 The report can be written in Word or a similar program and should
 contain plots and replies to the questions. You don’t need to include
-your code.
+your code. 
 
 Upload your report in CANVAS by 20th October
 
