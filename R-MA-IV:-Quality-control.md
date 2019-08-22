@@ -26,4 +26,4 @@ normalize and background arguments, and you will still get an
         ExpressionSet objects. Also use the main argument to set
         suitable titles to the two plots.
     * At the top of the plot window in RStudio there is a button called Export that you can use to save your plots.
-    * Add the boxplots of both your data sets (with and without background correction and/or normalization) to your report.
+    * **Add the boxplots of both your data sets (with and without background correction and/or normalization) to your report.**
