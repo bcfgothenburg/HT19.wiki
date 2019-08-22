@@ -98,3 +98,10 @@ colnames(design) <- c("Intercept","corn2","corn5","corn10")
     the gene names. Use this column as input to the ID argument in
     `avereps()`. Run the last three steps again with this new data (from
     lmFit and onwards). Did the results change?
+14. Now create the top tables, one for each comparison, containing the
+    complete results. The coef argument in `topTables()` tells which
+    coefficient in the design matrix to look at. Remember that the
+    intercept is included in the design matrix, so `coef=1` would give
+    results for the intercept.
+15. Look at the head of your different top tables. Do you see a trend in
+    the top fold changes and p-values?
