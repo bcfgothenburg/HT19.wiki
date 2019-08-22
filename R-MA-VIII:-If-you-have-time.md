@@ -32,8 +32,21 @@ comparisons.
 5.  This is Agilent data, so we can use the `read.maimages()` function.
     Use it to read the data.
 
-
 6.  Do background correction with `limma::backgroundCorrect()` using the
     normexp method. (Both limma and oligo has functions called `backgroundCorrect()`, to be sure you use the correct one type `package::function()`)
+
+<!-- end list -->
+
+7.  Do quantile normalization using the `normalizeBetweenArrays()`
+    function.
+
+<!-- end list -->
+
+8.  If you have saved your data in a variable called y the following
+    code calculates the 95th percentile of the negative probes, and only
+    keep regular probes that are at least 10% higher than this 95th
+    percentile on at least 4 arrays, and saves the remaining data in a
+    variable called
+y0:
 
 <!-- end list -->
