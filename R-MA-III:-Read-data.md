@@ -1,3 +1,4 @@
+## Read data
 
 All installed packages are saved in the same place, each one in a
 separate folder. In the estrogen package folder there is a folder called
@@ -41,27 +42,56 @@ readdir <- system.file("extdata", package = "estrogen")
 6.  Now use the `readTargets()` function to read the targets file, and
     save it as a variable called targets. The file is already in a nice
     format, so all you need to input is the path to the file (which you
-    stored in the variable readdir) and the name of the targets file.
+    stored in the variable `readdir`) and the name of the targets file.
     Use the help file for `readTargets()` if you don’t know how to write
     the arguments.
 
 <!-- end list -->
+
+``` r
+targets<-readTargets("targLimma.txt", path=readdir)
+```
 
 7.  Take a look your targets object to learn what information is
     included.
 
 <!-- end list -->
 
+``` r
+targets
+```
+
+    ##            Name     FileName Target estrogen time.h
+    ## low10-1  low10A  low10-1.cel neg10h   absent     10
+    ## low10-2  low10B  low10-2.cel neg10h   absent     10
+    ## high10-1  hi10A high10-1.cel est10h  present     10
+    ## high10-2  hi10B high10-2.cel est10h  present     10
+    ## low48-1  low48A  low48-1.cel neg48h   absent     48
+    ## low48-2  low48B  low48-2.cel neg48h   absent     48
+    ## high48-1  hi48A high48-1.cel est48h  present     48
+    ## high48-2  hi48B high48-2.cel est48h  present     48
+
 8.  We will now read all the data into R. Since we work with Affymetrix
-    data we use the <!--`ReadAffy()` function from the `affy` package or-->
+    data we use
+    <!--the `ReadAffy()` function from the `affy` package or-->
     `read.celfiles()` in the `oligo` package.
-      - Read in the data using the `affy::ReadAffy()` or
-        `oligo::read.celfiles()` function, and store it in an object
-        called `rawData`. You will need to input a vector of filenames
-        (using the filenames argument) and a path to the data files
-        (using the celfile.path argument). By default the samples get
-        the same names as the data files, but since you have a sample
-        name vector in the targets data frame you can use this together
-        with the sampleNames argument to give the samples proper names.
+      - Read in the data using the <!-- `affy::ReadAffy()` or -->
+        `read.celfiles()` function, and store it in an object called
+        `rawData`. You will need to input a vector of filenames (using
+        the `filenames` argument), the filenames vector need to be the
+        full path to the files, to get this you can use
+        `file.path(readdir,vector_of_filenames)` (replace
+        `vector_of_filenames` with the correct
+        vector)<!--and a path to the data files (using the celfile.path argument)-->.
+      - By default the samples get the same names as the data files, but
+        since you have a sample name vector in the targets data frame
+        you can use this together with the `sampleNames` argument to
+        give the samples proper names.
 
 <!-- end list -->
+
+
+***
+### Next: [Quality control](https://github.com/bcfgothenburg/HT19/wiki/R-MA-IV:-Quality-control)  
+### Previous: [Install and load packages](https://github.com/bcfgothenburg/HT19/wiki/R-MA-II:-Install-and-load-packages)
+### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R) 
