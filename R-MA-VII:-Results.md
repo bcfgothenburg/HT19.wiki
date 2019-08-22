@@ -35,3 +35,9 @@
     2.  **Save this plot and include it in your report**
 
 <!-- end list -->
+
+
+***
+### Next: [If you have time I](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VIII:-If-you-have-time) 
+### Previous: [Data analysis](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VI:-Data-analysis) 
+### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
