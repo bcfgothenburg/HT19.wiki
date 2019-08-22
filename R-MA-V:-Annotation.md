@@ -37,3 +37,10 @@ fData(normData) <- data.frame(Symbol = Symbol)
 3.  Now use the `fData()` function together with the `head()` function
     again on your normalized data to see the the gene names of your
     first probes.
+
+
+
+***
+### Next: [Data analysis](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VI:-Data-analysis)  
+### Previous: [Quality control](https://github.com/bcfgothenburg/HT19/wiki/R-MA-IV:-Quality-control)  
+### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
