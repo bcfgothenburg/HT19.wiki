@@ -31,3 +31,9 @@ comparisons.
 
 5.  This is Agilent data, so we can use the `read.maimages()` function.
     Use it to read the data.
+
+
+6.  Do background correction with `limma::backgroundCorrect()` using the
+    normexp method. (Both limma and oligo has functions called `backgroundCorrect()`, to be sure you use the correct one type `package::function()`)
+
+<!-- end list -->
