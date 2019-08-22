@@ -9,7 +9,7 @@
   * [If you have time II](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VIII:-If-you-have-time2) 
 
 ***
-### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R) 
+### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R) 
 ***
 _Developed by Arvid Sondén 2016_
 
