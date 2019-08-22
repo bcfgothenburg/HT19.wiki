@@ -69,3 +69,32 @@ value in the isexprs vector).
     reference simply by putting it first when inputting the levels. Run
     one line at a time and try to figure out what happens in each step
     before doing the next one:
+
+``` r
+Treatment <- targets$Characteristics.treatment.
+levels<-c("10 ml/kg saline","2 ml/kg corn oil","5 ml/kg corn oil","10 ml/kg corn oil")
+Treatment <- factor(Treatment,levels=levels)
+
+design <- model.matrix(~Treatment)
+colnames(design) <- c("Intercept","corn2","corn5","corn10")
+```
+
+10. Use `lmFit()` to fit the linear models.
+11. Since the experimental design is simple (we are only interested in
+    comparing the reference to the other, one at a time) we don´t need
+    to state a contrast matrix. So continue with the `eBayes()` function
+    directly.
+12. Run the `decideTests()` function on your fit to see how many
+    comparisons were upregulated and downregulated (don’t mind the
+    intercept). You will get a very long list (one row for each probe),
+    but the `summary()` applied to this list will give the information
+    you are looking for.
+13. Here we only look at the probe level. If we instead want to look at
+    gene level we can use the `avereps()` function to calculate the
+    average of probes representing the same gene. The `avereps()`
+    function needs your data `y0` together with the ID argument which
+    should be a list of gene names. Look at the head of the genes data
+    frame belonging to y0. In the column `SystematicName` you can find
+    the gene names. Use this column as input to the ID argument in
+    `avereps()`. Run the last three steps again with this new data (from
+    lmFit and onwards). Did the results change?
