@@ -73,3 +73,6 @@ ct <- relevel(ct, ref="LP")
 ```
 
 11. Venn diagram: make a venn diagram displaying the number of up- and down-regulated genes
+
+12. Make Volcano plots of the coefficients `ctML` and `ctMS` using your
+    preferred volcano plot function.
