@@ -139,9 +139,10 @@ colnames(design) <- c("Intercept","corn2","corn5","corn10")
     5.  You can use the pch and cex parameters to get a better looking
         plot. Try inputting different numbers (1,2,3 …) and see what
         happens.
-    6.  To make the plot look really good use the xlab and ylab
-        parameters to add some nice labels to your axes, and the main
-        argument to add a suiting title.
+    6.  To make the plot look really good use the xlab and ylab in
+        `plot()` parameters to add some nice labels to your axes, and
+        the main argument to add a suiting title. If you use `ggplot`
+        add the functions `xlab()` and `ylab()`.
 
 
 ***
