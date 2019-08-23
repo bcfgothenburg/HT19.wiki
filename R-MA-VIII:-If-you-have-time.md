@@ -143,3 +143,8 @@ colnames(design) <- c("Intercept","corn2","corn5","corn10")
         parameters to add some nice labels to your axes, and the main
         argument to add a suiting title.
 
+
+***
+### Next: [If you have time II](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VIII:-If-you-have-time2) 
+### Previous: [Results](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VII:-Results) 
+### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
