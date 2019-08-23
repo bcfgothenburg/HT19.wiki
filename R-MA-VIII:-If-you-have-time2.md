@@ -45,11 +45,11 @@ dim(y)
     define the design matrix, comparing the cell types, fill in the `...` below:
 
 <!-- end list -->
-    ``` 
+    
     ct <- factor(...)
     design <- model.matrix(~0+ct)
     colnames(design) <- levels(ct)
-    ```
+    
 
 ``` r
 dupcor <- duplicateCorrelation(y,design,block=targetsI$Donor)
