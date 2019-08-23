@@ -72,9 +72,4 @@ dupcor$consensus.correlation
 ct <- relevel(ct, ref="LP")
 ```
 
-``` r
-design <- model.matrix(~ct)
-fit <- lmFit(y,design,block=targetsI$Donor,correlation=dupcor$consensus.correlation)
-fit2 <- fit[,c("ctMS","ctML")]
-fit2 <- eBayes(fit2, trend=TRUE)
-```
+11. Venn diagram: make a venn diagram displaying the number of up- and down-regulated genes
