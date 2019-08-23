@@ -45,7 +45,7 @@ dim(y)
     define the design matrix, comparing the cell types, fill in the `...` below:
 
 <!-- end list -->
-    ``` r
+    ``` 
     ct <- factor(...)
     design <- model.matrix(~0+ct)
     colnames(design) <- levels(ct)
