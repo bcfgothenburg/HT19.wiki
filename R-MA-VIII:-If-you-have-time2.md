@@ -55,3 +55,26 @@ dim(y)
 dupcor <- duplicateCorrelation(y,design,block=targetsI$Donor)
 dupcor$consensus.correlation
 ```
+
+9.  Use `lmFit()` to fit the linear models, here you will also need to
+    use the arguments
+    `lmFit(..,block=targetsI$Donor,correlation=dupcor$consensus.correlation)`.
+    We will look at all possible pairwise combinations between the
+    epithelial cell types (ML, MS, LP). Create the contrast matrix for
+    these comparisons, and then run `eBayes`.
+
+10. Next we will define LP as the reference group and compare the
+    expression of LP to the others.
+
+<!-- end list -->
+
+``` r
+ct <- relevel(ct, ref="LP")
+```
+
+``` r
+design <- model.matrix(~ct)
+fit <- lmFit(y,design,block=targetsI$Donor,correlation=dupcor$consensus.correlation)
+fit2 <- fit[,c("ctMS","ctML")]
+fit2 <- eBayes(fit2, trend=TRUE)
+```
