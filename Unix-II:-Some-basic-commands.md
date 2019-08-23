@@ -40,7 +40,7 @@ Q8. Suggest a command to extract the first column from the comma-separated file 
 
 ## sort
 
-Q9. What is the command to sort the file **``dat2.txt``** numerically by the numbers in column 2?
+Q9. What is the command to sort the file **``Fly_B.counts``** numerically by the positions in column 2?
 
 Q10. What is the command to sort the lines of the **``Homo_sapiens.chr10.gtf``** file, based on the information in the column showing strand +/- ? Save the sorted lines in a new file.
 
@@ -52,7 +52,7 @@ Q11. See exercise 10. For the exons in the file created, extract the strand colu
 
 Q12. Suggest a command to find all files in your directory with the extension **``.txt``**, using **find**.
 
-Q13. When would you prefer to use the above **find** command instead of the command  ** ``ls *.txt``**?
+Q13. When would you prefer to use the above **find** command instead of the command  **``ls *.txt``**?
 
 ## comm
 
@@ -60,13 +60,25 @@ Q14. Write a command that outputs the gene-names that are found in both the file
 
 Q15. Write a command that outputs the gene-names that are unique to **``genelist2.txt``**
 
+## sed
+
+Q16. What is the command to change all ``+`` to ``pos`` and ``-`` to ``neg`` from **``Fly_B.counts``**?
+
+Q17. What is the command to change all ``science`` instances in **``science.txt``**, regardless of its case, to ``Science``?
+
 ## A combination of commands and piping
 
-Q16. Examine again the file **``Homo_sapiens.chr10.gtf``**. How many different types of transcripts are there (field 2)? How many lines are annotated ``lincRNA``?
+Q18. Examine again the file **``Homo_sapiens.chr10.gtf``**. How many different types of transcripts are there (field 2)? How many lines are annotated ``lincRNA``?
 
-Q17. What is the command to extract the accession codes _(like AY156735.1 in the line ">gi|24209941|gb|AY156735.1| HIV-1 clone P2.BCM.RT from USA reverse transcriptase (pol) gene, partial cds")_ from the file **``rt.fa``**?
+Q19. What is the command to extract the accession codes _(like AY156735.1 in the line ">gi|24209941|gb|AY156735.1| HIV-1 clone P2.BCM.RT from USA reverse transcriptase (pol) gene, partial cds")_ from the file **``rt.fa``**?
 
+Q20. Change all mutations in chrX and chrY in **``S1.vcf``** to chr23 and chr24, saving it to a new file, what command line did you use?
 
+Q21. Add a "#" to every empty line in **``rt.fa``**. How many did you added? 
+
+Q22. Select all ``UTR`` regions from the ``ADK`` gene that are in **``Homo_sapiens.chr10.gtf``**. Modify the output so you only display the chromosome, start, end, gene_id and transcript_name. Append the output to the file you created under Q18
+
+Q23. What is the most used word in **``science.txt``**?
 
 ***
 ### Next: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/HT19/wiki/Unix-III:-Warm-up-exercises) 
@@ -74,3 +86,4 @@ Q17. What is the command to extract the accession codes _(like AY156735.1 in the
 ***
 
 _Developed by Katarina Truvé, 2018._
+_Modified by Marcela Dávila, 2019._
