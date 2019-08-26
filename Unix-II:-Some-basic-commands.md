@@ -76,7 +76,7 @@ Q20. Change all mutations in chrX and chrY in **``S1.vcf``** to chr23 and chr24,
 
 Q21. Add a "#" to every empty line in **``rt.fa``**. How many did you added? 
 
-Q22. Select all ``UTR`` regions from the ``ADK`` gene that are in **``Homo_sapiens.chr10.gtf``**. Modify the output so you only display the chromosome, start, end, gene_id and transcript_name. Append the output to the file you created under Q18
+Q22. Select all ``UTR`` regions from the ``ADK`` gene that are in **``Homo_sapiens.chr10.gtf``**. Modify the output so you only display the chromosome, start, end, gene_id and transcript_name. Append the output to the file you created under Q20
 
 Q23. What is the most used word in **``science.txt``**?
 
