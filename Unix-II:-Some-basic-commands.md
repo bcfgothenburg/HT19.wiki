@@ -64,7 +64,7 @@ Q15. Write a command that outputs the gene-names that are unique to **``genelist
 
 Q16. What is the command to change all ``+`` to ``pos`` and ``-`` to ``neg`` from **``Fly_B.counts``**?
 
-Q17. What is the command to change all ``science`` instances in **``science.txt``**, regardless of its case, to ``Science``?
+Q17. What is the command to change all ``science`` instances in **``science.txt``**, regardless of its case, to ``SCIENCE``?
 
 ## A combination of commands and piping
 
