@@ -15,7 +15,7 @@ For these exercises, we will be using data from samples AS_2 (exome) from this [
 
 Connect to the server using MobaXterm (PC users) or your local Terminal (MACS users):
 
-    ssh -X your_account@rudy.biomedicine.gu.se
+    ssh -X your_account@remote_server
 
 
 ***
