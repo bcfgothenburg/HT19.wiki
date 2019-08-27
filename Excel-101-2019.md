@@ -7,7 +7,7 @@
 
 ## Excel practical
 
-  * [practical file](https://github.com/bcfgothenburg/HT18/raw/master/Excell%20Practical%202018.docx) 
+  * [practical file](https://github.com/bcfgothenburg/HT18/raw/master/Excel%20Practical%202018.docx) 
   * [Module 1 data](https://github.com/bcfgothenburg/HT18/wiki/Excel-Module-1)
   * [Module 4 data](https://github.com/bcfgothenburg/HT18/wiki/Module-4-filtering-and-Sorting)
   * [Module 7 data](https://github.com/bcfgothenburg/HT18/wiki/Module-7-Gene-Expression)
