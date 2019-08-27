@@ -10,6 +10,6 @@ Here we are going to look at the efficiency of the PCR reaction visually, using 
 4.	**Look at the slope of the trend line. What does the slope indicate? What are the values of the slope and R<sup>2</sup>? Include the values in your report.**
 
 ***
-### Next: [PCR not 100% efficiency](https://github.com/bcfgothenburg/HT19/wiki/Exercise-4.-Standard-curve-&-not-100%-efficiency) 
+### Next: [Standard curve & not 100% efficiency](https://github.com/bcfgothenburg/HT19/wiki/Exercise-4.-Standard-curve-quantification) 
 ### Previous: [PCR efficiency](https://github.com/bcfgothenburg/HT19/wiki/Exercise-2.-PCR-efficiency)  
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
