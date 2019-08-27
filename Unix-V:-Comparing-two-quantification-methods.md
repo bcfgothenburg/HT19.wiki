@@ -8,9 +8,9 @@ _Course: HT18 Unix with applications to next generation sequencing data (SC00025
 ![Alignment ](https://github.com/bcfgothenburg/HT17/blob/master/Alignment.PNG)
 ***
 
-Copy ``Fly_R1.fastq.gz`` and ``Fly_R2.fastq.gz`` from ``/home/marcela/unix/files``, if you don't have them already.
+First, we need to map our reads (``Fly_R1.fastq.gz`` and ``Fly_R2.fastq.gz``) to the fly genome. **No need to copy them since we won't be actually running the following command line.**
 
-First, we need to map our reads to the fly genome. [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) is one of many mappers that can be used to align sequencing reads to long reference sequences. If you type ``bowtie2`` you will get a pretty big list of different parameters!. 
+[Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) is one of many mappers that can be used to align sequencing reads to long reference sequences. If you type ``bowtie2`` you will get a pretty big list of different parameters!. 
 
 >**Q1. What would be a minimum command line to run bowtie2 using ``Fly_R1.fastq.gz`` and ``Fly_R2.fastq.gz`` as input read files? You can use ``Bowtie2Index/genome`` as the Index filename prefix**
 
