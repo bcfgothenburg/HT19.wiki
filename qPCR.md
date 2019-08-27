@@ -1,13 +1,11 @@
-## Background 
-PCR is typically used to measure the amount of gene transcripts or double-stranded DNA in a sample and is used for both diagnostic and basic research. 
-In these exercises we will assess efficiency and quantify gene expression, as well as compare expression between groups
-## Instructions
-One question per exercise is highlighted bold. These question needs to be addressed in your report to pass this course.  
-The report can be written in Word or a similar program and should reply to the questions. You don’t need to include your code. 
+* [qPCR Exercises: Getting Started](https://github.com/bcfgothenburg/HT19/wiki/qPCR-Exercises:-Getting-Started)  
+* [Relative quantification](https://github.com/bcfgothenburg/HT19/wiki/Exercise-1.-Relative-quantification)  
+* [PCR efficiency](https://github.com/bcfgothenburg/HT19/wiki/Exercise-2.-PCR-efficiency)  
+* [PCR efficiency visually](https://github.com/bcfgothenburg/HT19/wiki/Exercise-3.-PCR-efficiency-visually)  
+* [Standard curve & not 100% efficiency](https://github.com/bcfgothenburg/HT19/wiki/Exercise-4.-Standard-curve-&-not-100%-efficiency)  
+* [Statistical significance](https://github.com/bcfgothenburg/HT19/wiki/Exercise-5.-Statistical-significance)  
 
-Upload your report in CANVAS by 20th October.
-
-Good Luck\!
-
-### Next: [Relative quantification](https://github.com/bcfgothenburg/HT19/wiki/Exercise-1.-Relative-quantification) 
-### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
+***
+### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R) 
+***
+_Developed by Björn Andersson 2019_
