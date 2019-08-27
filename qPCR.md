@@ -2,7 +2,7 @@
 * [Relative quantification](https://github.com/bcfgothenburg/HT19/wiki/Exercise-1.-Relative-quantification)  
 * [PCR efficiency](https://github.com/bcfgothenburg/HT19/wiki/Exercise-2.-PCR-efficiency)  
 * [PCR efficiency visually](https://github.com/bcfgothenburg/HT19/wiki/Exercise-3.-PCR-efficiency-visually)  
-* [Standard curve & not 100% efficiency](https://github.com/bcfgothenburg/HT19/wiki/Exercise-4.-Standard-curve-&-not-100%-efficiency)  
+* [Standard curve & not 100% efficiency](https://github.com/bcfgothenburg/HT19/wiki/Exercise-4.-Standard-curve-quantification)  
 * [Statistical significance](https://github.com/bcfgothenburg/HT19/wiki/Exercise-5.-Statistical-significance)  
 
 ***
