@@ -14,3 +14,6 @@ Q1 Do any of your cluster correspond to a specific cell type?
 
 
 Well done everyone! Now you have a good understanding about what information you can get from singe-cell RNA-seq.
+
+* [Back to start scRNAseq](https://github.com/bcfgothenburg/HT19/wiki/R-scRNAseq)
+* [Previous: Clustering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VII:-Clustering)
