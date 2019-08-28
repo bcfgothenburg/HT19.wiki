@@ -53,7 +53,7 @@ dim(y)
     
 
 ``` r
-dupcor <- duplicateCorrelation(y,design,block=targetsI$Donor)
+dupcor <- duplicateCorrelation(y, design, block=targetsI$Donor)
 dupcor$consensus.correlation
 ```
 
