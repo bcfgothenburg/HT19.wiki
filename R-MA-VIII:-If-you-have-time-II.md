@@ -1,4 +1,5 @@
-## If you have time II - Illumina
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 This dataset has repeated measurements on the same samples which need to
 taken care of in the analysis
