@@ -12,3 +12,6 @@ Get the folder filtered_gene_bc_matrices.tar.gz from ???. Put it in you folder o
 4. Take a look at the object again. 
 
 Q. How many genes and cells where removed?
+
+* [Next: Quality control and filtering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-III:-QC---quality-control-and-filtering)
+* [Previous: Install and load packages](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-I:-Install-and-load-packages)
