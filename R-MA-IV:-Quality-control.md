@@ -43,3 +43,10 @@ normalize and background arguments, and you will still get an
 ### Next: [Annotation](https://github.com/bcfgothenburg/HT19/wiki/R-MA-V:-Annotation) 
 ### Previous: [Read data](https://github.com/bcfgothenburg/HT19/wiki/R-MA-III:-Read-data)  
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R) 
+***
+
+_Developed by Arvid Sondén 2016_
+
+_Revised by Maria Nethander 2017_
+
+_Revised by Malin Östensson 2019_
