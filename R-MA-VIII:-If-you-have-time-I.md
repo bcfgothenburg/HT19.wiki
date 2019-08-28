@@ -113,7 +113,7 @@ colnames(design) <- c("Intercept","corn2","corn5","corn10")
     3. By default, `EnhancedVolcano` sets a cutoff on (unadjusted)
         p-values at 10<sup>-6</sup>. Find out which cutoff corresponds to
         adjusted p-value \< 0.05, and adjust the plot.
-    4.  The default cutoff for logFC is \(\pm 1\). Now adjust this
+    4.  The default cutoff for logFC is &plusmn; \(\pm 1\). Now adjust this
         cutoff to 1.5 in the plot.
     5. Finally adjust the title and subtitle of the plot to be descriptive of which level/comparison is displayed in the plot.
 
