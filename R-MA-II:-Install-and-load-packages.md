@@ -39,3 +39,10 @@ biocLite(c("estrogen", "limma","affy", "oligo","annotate","hgu95av2.db"))
 ### Next: [Read data](https://github.com/bcfgothenburg/HT19/wiki/R-MA-III:-Read-data) 
 ### Previous: [Instructions](https://github.com/bcfgothenburg/HT19/wiki/R-MA-I:-Instructions) 
 ### Home: [Gene expression analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R) 
+***
+
+_Developed by Arvid Sondén 2016_
+
+_Revised by Maria Nethander 2017_
+
+_Revised by Malin Östensson 2019_
