@@ -1,4 +1,4 @@
-### Course: HT19 Analysis-of-next-generation-sequencing-data (SC00024)
+### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
 <hr>
 
 With [FastQ Screen](https://www.bioinformatics.babraham.ac.uk/projects/fastq_screen/) you can check that your libraries  contain the genomes that are supposed to have, along with PhiX, Vectors or other contaminants commonly seen in sequencing experiments. 
@@ -52,8 +52,8 @@ Once you are done, you can run ``multiqc`` on the ``FastQScreen`` to gather your
 
 
 ***
-### Next: [QC IV: Quality filtering](https://github.com/bcfgothenburg/HT19/wiki/QC-IV-Quality-filtering)
-### Previous: [QC II: Quality check](https://github.com/bcfgothenburg/HT19/wiki/QC-II:-Quality-check)
+### Next: [QC IV: Quality filtering](https://github.com/bcfgothenburg/HT19/wiki/NGS-QC-IV-Quality-filtering)
+### Previous: [QC II: Quality check](https://github.com/bcfgothenburg/HT19/wiki/NGS-QC-II:-Quality-check)
 
 ***
 
