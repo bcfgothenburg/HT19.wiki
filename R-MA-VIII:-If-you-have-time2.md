@@ -76,3 +76,5 @@ ct <- relevel(ct, ref="LP")
 
 12. Make Volcano plots of the coefficients `ctML` and `ctMS` using your
     preferred volcano plot function.
+
+_Developed by Malin Östensson 2019_
