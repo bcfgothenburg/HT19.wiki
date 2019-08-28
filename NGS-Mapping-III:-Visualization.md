@@ -1,4 +1,4 @@
-### Course: HT19 Analysis-of-next-generation-sequencing-data (SC00024)
+### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
 <hr>
 
 Now let's visualize the alignment files!
@@ -52,9 +52,9 @@ RNAs targeted/expressed?
 
 ***
 
-### Previous: [Mapping II: Aligners](https://github.com/bcfgothenburg/HT19/wiki/Mapping-II:-Aligners)
+### Previous: [Mapping II: Aligners](https://github.com/bcfgothenburg/HT19/wiki/NGS-Mapping-II:-Aligners)
 
-### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
+### Home: [Analysis of next generation sequencing data (F19H0079)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
 ***
 
 _Developed by Marcela Dávila, 2017._
