@@ -34,7 +34,7 @@ Set the environment by:
 This file contains the paths to some tools you will be using. Have a look if you want.
 
 ***
-### Next: [QC II: Quality check](https://github.com/bcfgothenburg/HT19/wiki/QC-II:-Quality-check)
+### Next: [QC II: Quality check](https://github.com/bcfgothenburg/HT19/wiki/NGS-QC-II:-Quality-check)
 
 ### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
 
