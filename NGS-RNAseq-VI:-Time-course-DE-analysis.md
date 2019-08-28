@@ -149,7 +149,7 @@ pheatmap(mat, breaks=seq(from=-thr, to=thr, length=101),cluster_col=FALSE)
 
 
 ***
-### Previous: [RNAseq V: Paired DE analysis](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-V-Paired-DE-analysis)
+### Previous: [RNAseq V: Paired DE analysis](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-V:-Paired-DE-analysis)
 ### Home: [Analysis of next generation sequencing data (F19H0079)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
 ***
 _Developed by Katarina Truvé, 2018_
