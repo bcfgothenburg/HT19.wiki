@@ -1,4 +1,4 @@
-### Course: HT19 Analysis of next generation sequencing data (SC00024)
+### Course: Analysis of next generation sequencing data (F19H0079)
 <hr>
 
 ## PCR duplicates
@@ -62,9 +62,9 @@ beginning of the VCF file.
 
 
 ***
-### Next: [Exome IV: Variant annotation and filtering](https://github.com/bcfgothenburg/HT19/wiki/Exome-IV:-Variant-annotation-and-filtering)
+### Next: [Exome IV: Variant annotation and filtering](https://github.com/bcfgothenburg/HT19/wiki/NGS-Exome-IV:-Variant-annotation-and-filtering)
 
-### Previous: [Exome II: QC, filtering and mapping](https://github.com/bcfgothenburg/HT19/wiki/Exome-II:-QC,-filtering-and-mapping)
+### Previous: [Exome II: QC, filtering and mapping](https://github.com/bcfgothenburg/HT19/wiki/NGS-Exome-II:-QC,-filtering-and-mapping)
 
 ***
 _Developed by Marcela Dávila, 2017._
