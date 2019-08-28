@@ -17,3 +17,10 @@ Good Luck\!
 ***
 ### Next: [Install and load packages](https://github.com/bcfgothenburg/HT19/wiki/R-MA-II:-Install-and-load-packages) 
 ### Home: [Gene expression analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R) 
+***
+
+_Developed by Arvid Sondén 2016_
+
+_Revised by Maria Nethander 2017_
+
+_Revised by Malin Östensson 2019_
