@@ -1,3 +1,6 @@
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
+
 The first data that we will work with is from an experiment on MCF7
 breast cancer cells using Affymetrix HGU95av2 arrays, where the aim is
 to study which genes respond to estrogen (and also which ones respond
