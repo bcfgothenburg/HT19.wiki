@@ -1,4 +1,4 @@
-### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
+### Course: Analysis of next generation sequencing data (F19H0079)
 <hr>
 
 **The purpose of this exercise for you to become familiar with the workflow used to analyze targeted sequencing data.**
