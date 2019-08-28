@@ -1,4 +1,4 @@
-### Course: HT19 Analysis-of-next-generation-sequencing-data (SC00024)
+### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
 <hr>
 
 **The purpose of this exercise for you to become familiar with the workflow used to analyze targeted sequencing data.**
@@ -39,9 +39,9 @@ Copy and untar ``exome.tar.gz`` from ``/home/teacher3/``. Have a look at the dif
 
 
 ***
-### Next: [Exome II: QC, filtering and mapping](https://github.com/bcfgothenburg/HT19/wiki/Exome-II:-QC,-filtering-and-mapping)
+### Next: [Exome II: QC, filtering and mapping](https://github.com/bcfgothenburg/HT19/wiki/NGS-Exome-II:-QC,-filtering-and-mapping)
 
-### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
+### Home: [Analysis of next generation sequencing data (F19H0079)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
 ***
 
 _Developed by Marcela Dávila, 2017._
