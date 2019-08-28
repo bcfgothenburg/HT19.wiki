@@ -1,4 +1,4 @@
-### Course: HT19 Analysis-of-next-generation-sequencing-data (SC00024)
+### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
 <hr>
 
 Remember that depending on the type of data, there will be a better suited mapper. For instance, for DNA sequencing, **bowtie2** and **bwa** are two of the most used short read aligners. While bowtie2 is faster, bwa is more sensitive.
@@ -80,7 +80,7 @@ Collect some metrics using **picard tools**.
 
 
 ***
-### Next: [Mapping III: Visualization](https://github.com/bcfgothenburg/HT19/wiki/Mapping-III:-Visualization)
-### Previous: [Mapping I: Intro](https://github.com/bcfgothenburg/HT19/wiki/Mapping-I:-Intro)
+### Next: [Mapping III: Visualization](https://github.com/bcfgothenburg/HT19/wiki/NGS-Mapping-III:-Visualization)
+### Previous: [Mapping I: Intro](https://github.com/bcfgothenburg/HT19/wiki/NGs-Mapping-I:-Intro)
 ***
 _Developed by Marcela Dávila, 2017._
