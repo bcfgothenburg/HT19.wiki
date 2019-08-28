@@ -1,4 +1,5 @@
-## Data analysis
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 Now the data is loaded and annotated. It’s time to start analyzing the
 data\!
