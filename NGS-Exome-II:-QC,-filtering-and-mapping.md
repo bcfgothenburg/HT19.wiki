@@ -1,4 +1,4 @@
-### Course: HT19 Analysis-of-next-generation-sequencing-data (SC00024)
+### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
 <hr>
 
 Due to limit in time, we will be working with chr11. The control sample has already been analyzed from top to toe, 
@@ -43,9 +43,9 @@ samtools index Alignment/AS_2.bwa.sort.fix.bam
 
 
 ***
-### Next: [Exome III: Alignment processing and variant discovery](https://github.com/bcfgothenburg/HT19/wiki/Exome-III:-Alignment-processing-and-variant-discovery)
+### Next: [Exome III: Alignment processing and variant discovery](https://github.com/bcfgothenburg/HT19/wiki/NGS-Exome-III:-Alignment-processing-and-variant-discovery)
 
-### Previous: [Exome I: Intro](https://github.com/bcfgothenburg/HT19/wiki/Exome-I:-Intro)
+### Previous: [Exome I: Intro](https://github.com/bcfgothenburg/HT19/wiki/NGS-Exome-I:-Intro)
 
 ***
 
