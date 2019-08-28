@@ -167,7 +167,7 @@ Remember that you can save these results for processing outside R:
 write.table(res_DPN_OHT_paired, file="res_DPN_OHT_paired.txt", col.names=TRUE, row.names=TRUE, sep="\t", quote=FALSE, na="NA")
 ```
 ***
-### Next: [RNAseq VI: Time course DE analysis](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-VI-Time-course-DE-analysis)
+### Next: [RNAseq VI: Time course DE analysis](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-VI:-Time-course-DE-analysis)
 ### Previous: [RNAseq IV: Gene quantification](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-IV:-Gene-quantification)
 
 ***
