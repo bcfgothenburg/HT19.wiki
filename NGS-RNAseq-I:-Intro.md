@@ -20,7 +20,7 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
 ```
 
 ***
-### Next: [RNAseq II: Matrix-count](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-II:-Matrix-count)
+### Next: [RNAseq II: Gene counts data](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-II:-Gene-counts-data)
 ### Home: [Analysis of next generation sequencing data (F19H0079)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
 ***
 
