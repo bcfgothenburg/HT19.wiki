@@ -32,3 +32,10 @@ data\!
 ### Next: [Results](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VII:-Results)  
 ### Previous: [Annotation](https://github.com/bcfgothenburg/HT19/wiki/R-MA-V:-Annotation)  
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
+***
+
+_Developed by Arvid Sondén 2016_
+
+_Revised by Maria Nethander 2017_
+
+_Revised by Malin Östensson 2019_
