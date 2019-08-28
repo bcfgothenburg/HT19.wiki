@@ -1,4 +1,4 @@
-### Course: HT19 Analysis-of-next-generation-sequencing-data (SC00024)
+### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
 <hr>
 
 **The purpose of this exercise is to introduce you to some common aligners and understand that you should be familiar with the data to be analyzed in order to pick the right tool.**
@@ -19,9 +19,9 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
 
 
 ***
-### Next: [Mapping II: Aligners](https://github.com/bcfgothenburg/HT19/wiki/Mapping-II:-Aligners)
+### Next: [Mapping II: Aligners](https://github.com/bcfgothenburg/HT19/wiki/NGS-Mapping-II:-Aligners)
 
-### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
+### Home: [Analysis of next generation sequencing data (F19H0079)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
 ***
 
 _Developed by Marcela Dávila, 2017._
