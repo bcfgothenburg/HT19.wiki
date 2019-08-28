@@ -30,7 +30,7 @@ Sometimes you can have problems with the RNA being fragmented (e.g degraded). Yo
 
 >Q5. Do you think we have a problem with fragmentation? 
 
-**_OPTIONAL: If you want to investigate further your BAM file, go for this [OPTIONAL](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-VI:-Optional) exercise at the end of the session_**
+**_OPTIONAL: If you want to investigate further your BAM file, go for this [OPTIONAL](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-VII:-Optional) exercise at the end of the session_**
 
 ***
 ### Next: [RNAseq IV: Gene quantification](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-IV:-Gene-quantification)
