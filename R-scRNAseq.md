@@ -4,7 +4,7 @@
 * [Normalization and Scaling](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-V:-Normalize-and-scale-the-data)
 * [Dimensional reduction](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VI:-Dimensional-Reduction-using-PCA)
 * [Clustering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VII:-Clustering)
-* [Differential expression](hhttps://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VIII:-Differential-Expression)
+* [Differential expression](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VIII:-Differential-Expression)
 
 
 
