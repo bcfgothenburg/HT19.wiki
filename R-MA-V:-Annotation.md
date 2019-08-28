@@ -1,4 +1,5 @@
-## Annotation
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 1.  The function `fData()` can extract feature data from your
     ExpressionSet objects.
