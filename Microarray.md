@@ -1,3 +1,5 @@
+## Course: Gene expression analysis using R (F19H0049)
+
   * [Instructions](https://github.com/bcfgothenburg/HT19/wiki/R-MA-I:-Instructions) 
   * [Install and load packages](https://github.com/bcfgothenburg/HT19/wiki/R-MA-II:-Install-and-load-packages) 
   * [Read data](https://github.com/bcfgothenburg/HT19/wiki/R-MA-III:-Read-data) 
