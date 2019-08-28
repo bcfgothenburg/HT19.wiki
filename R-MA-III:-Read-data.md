@@ -1,4 +1,6 @@
-## Read data
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
+
 
 All installed packages are saved in the same place, each one in a
 separate folder. In the estrogen package folder there is a folder called
