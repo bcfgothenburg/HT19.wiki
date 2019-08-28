@@ -5,21 +5,40 @@
 
 Now you will use ``DESeq2``, an R package that estimates variance-mean dependence in count data from high-throughput sequencing assays and tests for differential expression based on a model using the negative binomial distribution. In this exercise you will try some different design options.
 
+### The Data
+
 We will first use a publicly available dataset from the article by [Felix Haglund et al., “Evidence of a Functional Estrogen Receptor in Parathyroid Adenomas”, J Clin Endocrin Metab, Sep 2012](https://www.ncbi.nlm.nih.gov/pubmed/23024189). The purpose of the experiment was to investigate the role of the estrogen receptor in parathyroid tumors. The investigators derived primary cultures of parathyroid adenoma cells from 4 patients. These primary cultures were treated with diarylpropionitrile (DPN), an estrogen receptor β agonist, or with 4-hydroxytamoxifen (OHT). RNA was extracted at 24 hours and 48 hours from cultures under treatment and control.
 
-Copy the files ``Para_samples.txt`` and ``counts_para.txt`` from ``/home/teacher11/Analysis_of_NGS_data_RNA_seq/DE`` to your local computer.
+Control:
 
-```
-scp username@rudy.biomedicine.gu.se:/home/teacher11/Analysis_of_NGS_data_RNA_seq/DE/Para_samples.txt .
-scp username@rudy.biomedicine.gu.se:/home/teacher11/Analysis_of_NGS_data_RNA_seq/DE/counts_para.txt .
-```
+| time | sample (P1) | sample (P2) | sample (P3) | sample (P4) |
+|------|-------------|-------------|-------------|-------------|
+| 24h  | SRS308865 | SRS308871 | SRS308877 | | 
+| 48h  | SRS308866 | SRS308872 | SRS308878 | SRS308883 | 
+
+DPN:
+
+| time | sample (P1) | sample (P2) | sample (P3) | sample (P4) |
+|------|-------------|-------------|-------------|-------------|
+| 24h  | SRS308867 | SRS308873 | SRS308879 | SRS308884 | 
+| 48h  | SRS308868 | SRS308874 | SRS308880 | SRS308885 | 
+
+OHT:
+
+| time | sample (P1) | sample (P2) | sample (P3) | sample (P4) |
+|------|-------------|-------------|-------------|-------------|
+| 24h  | SRS308869 | SRS308875 | SRS308881 | SRS308886 | 
+| 48h  | SRS308870 | SRS308876 | SRS308882 | SRS308887 | 
+
+Copy the files ``Para_samples.txt`` and ``counts_para.txt`` from ``/home/teacher11/Analysis_of_NGS_data_RNA_seq/DE`` to your local computer. Remember you can use ``scp <origin> <target>``.
+
 Start ``R`` in your local computer.
 
 Select your working directory (where you have the ``counts_para.txt`` file) by clicking:
 
  ``Session -> Set Working Directory -> Choose directory``
 
-_Copy/paste the following code but try to understand what each line is doing_
+**_Copy/paste the following code but try to understand what each line is doing_**
 
 Let's load the program ``DESeq2`` and read the count data (``counts_para.txt``) and information about the samples (``Para_samples.txt``):
 
@@ -50,7 +69,7 @@ vsd <- vst(dst, blind = FALSE)                           # blind means the dispe
 plotPCA( vsd, intgroup = c( "patient", "treatment"))
 ```
 
->Q15. What does the PCA plot tell you? What type of data cluster together?
+>Q9. What does the PCA plot tell you? What type of data cluster together?
 
 Let's have a look at the results from the DE analysis:
 
@@ -60,7 +79,7 @@ res_DPN <-results(dst,name="treatment_DPN_vs_Control")    # extracting DPN_vs_Co
 head(res_DPN[order(res_DPN$padj),], 10)                   # look at 10 most associated for DPN treatment
 ```
 
->Q16. Do you find any significantly (padj < 0.05) differentially expressed genes?
+>Q10. Do you find any significantly (padj < 0.05) differentially expressed genes?
 
 Another way to visualize the amount of significant genes is by plotting a histogram of the adjusted pvalues:
 
@@ -80,7 +99,7 @@ res_DPN_paired <-results(dsp,name="treatment_DPN_vs_Control")
 head(res_DPN_paired[order(res_DPN_paired$padj),], 10)
 ```
 
->Q17. Do you find any significant DEG now when using this paired design instead? 
+>Q11. Do you find any significant DEG now when using this paired design instead? 
 
 >Q18. Generate a histogram of the adjusted values for this paired design and compare it to the one from the previous design. Why are they different?
 
@@ -96,7 +115,7 @@ And check statistically significant genes:
 res_DPN_OHT_paired_sig <- res_DPN_OHT_paired[ which(res_DPN_OHT_paired$padj < 0.01), ]
 res_DPN_OHT_paired_sig
 ```
->Q19. How many genes have a adjusted p-value < 0.01?
+>Q12. How many genes have a adjusted p-value < 0.01?
 
 You can also generate an ``MA plot`` to visualize the log2 fold changes vs the mean normalized counts of all genes (dots in the plot), where a red dot shows statistically significant genes:
 
@@ -148,8 +167,8 @@ Remember that you can save these results for processing outside R:
 write.table(res_DPN_OHT_paired, file="res_DPN_OHT_paired.txt", col.names=TRUE, row.names=TRUE, sep="\t", quote=FALSE, na="NA")
 ```
 ***
-### Previous: [RNAseq II: Preprocessing](https://github.com/bcfgothenburg/HT19/wiki/RNAseq-II%3A-Preprocessing)
+### Next: [RNAseq VI: Time course DE analysis](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-VI-Time-course-DE-analysis)
+### Previous: [RNAseq IV: Gene quantification](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-IV:-Gene-quantification)
 
-### Next: [RNAseq IV: Time course DE analysis](https://github.com/bcfgothenburg/HT19/wiki/RNAseq-IV-Time-course-DE-analysis)
 ***
-_Created by Katarina Truvé, 2018_
+_Developed by Katarina Truvé, 2018_
