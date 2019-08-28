@@ -1,4 +1,5 @@
-## Quality control
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 Your data is currently saved as an <!--AffyBatch-->
 `ExpressionFeatureSet` object, which cannot be handled by limma. The
