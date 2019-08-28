@@ -1,4 +1,4 @@
-### Course: HT19 Analysis-of-next-generation-sequencing-data (SC00024)
+### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
 <hr>
 
 The first thing to do when you receive data is to check its quality and the composition of the sample. There are different tools for doing so, so let's try a couple.
@@ -30,8 +30,8 @@ Run ``multiqc -h`` to know how to run the tool. Run it and inspect the output fi
 
 
 ***
-### Next: [QC III: Library composition](https://github.com/bcfgothenburg/HT19/wiki/QC-III:-Library-composition)
-### Previous: [QC I: Intro](https://github.com/bcfgothenburg/HT19/wiki/QC-I:-Intro)
+### Next: [QC III: Library composition](https://github.com/bcfgothenburg/HT19/wiki/NGS-QC-III:-Library-composition)
+### Previous: [QC I: Intro](https://github.com/bcfgothenburg/HT19/wiki/NGS-QC-I:-Intro)
 
 ***
 
