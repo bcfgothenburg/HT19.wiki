@@ -13,3 +13,6 @@ Visualize the clusters using non-linear dimensional reduction techniques tSNE an
 4. Plot using `DimPlot()`. Don't forget to specify the reduction method.
 
 Q. What resolution do you think was the best one? And why?
+
+* [Next: Differential Expression](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VIII:-Differential-Expression)
+* [Previous: Dimensional reduction](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VI:-Dimensional-Reduction-using-PCA)
