@@ -1,4 +1,4 @@
-### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
+### Course: Analysis of next generation sequencing data (F19H0079)
 <hr>
 
 Due to limit in time, we will be working with chr11. The control sample has already been analyzed from top to toe, 
