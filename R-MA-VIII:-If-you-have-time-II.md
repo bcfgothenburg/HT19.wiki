@@ -81,6 +81,6 @@ ct <- relevel(ct, ref="LP")
 _Developed by Malin Östensson 2019_
 
 ***
-### Previous: [If you have time II](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VIII:-If-you-have-time-I) 
+### Previous: [If you have time I](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VIII:-If-you-have-time-I) 
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
 ***
