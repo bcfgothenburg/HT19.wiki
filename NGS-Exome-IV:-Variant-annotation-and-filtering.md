@@ -1,4 +1,4 @@
-### Course: HT19 Analysis of next generation sequencing data (SC00024)
+### Course: Analysis of next generation sequencing data (F19H0079)
 <hr>
 
 
@@ -73,8 +73,8 @@ Some mutations are slightly faded, what does this mean?
 
 
 ***
-### Previous: [Exome III: Alignment processing and variant discovery](https://github.com/bcfgothenburg/HT19/wiki/Exome-III:-Alignment-processing-and-variant-discovery)
+### Previous: [Exome III: Alignment processing and variant discovery](https://github.com/bcfgothenburg/HT19/wiki/NGS-Exome-III:-Alignment-processing-and-variant-discovery)
 
-### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
+### Home: [Analysis of next generation sequencing data (F19H0079)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
 ***
 _Developed by Marcela Dávila, 2017._
