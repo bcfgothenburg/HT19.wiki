@@ -11,7 +11,7 @@ When you are done, hand it in as you have been instructed earlier.
 Good Luck!
 
 ***
-### Next: [RNAseq pre-processing](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-II:-RNAseq-pre-processing) 
+### Next: [RNAseq pre-processing](https://github.com/bcfgothenburg/HT19/wiki/R-RNAseq-II:-RNAseq-pre-processing) 
 ### Home: [Gene expression analysis using R (F19H0049)](https://github.com/bcfgothenburg/HT19/wiki/R-programming-applied-to-genomic-data)
 
 
