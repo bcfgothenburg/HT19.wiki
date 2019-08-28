@@ -39,7 +39,7 @@
 
 
 ***
-### Next: [If you have time I](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VIII:-If-you-have-time) 
+### Next: [If you have time I](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VIII:-If-you-have-time-I) 
 ### Previous: [Data analysis](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VI:-Data-analysis) 
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
 ***
