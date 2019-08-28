@@ -30,7 +30,7 @@ The next step is to analyze the data in DEseq2.
 Now let's explore paired data and time series analysis.
 
 ***
-### Next: [RNAseq V: Paired DE analysis](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-V-Paired-DE-analysis)
+### Next: [RNAseq V: Paired DE analysis](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-V:-Paired-DE-analysis)
 ### Previous: [RNAseq III: Alignment QC](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-III:-Alignment-QC)
 ***
 
