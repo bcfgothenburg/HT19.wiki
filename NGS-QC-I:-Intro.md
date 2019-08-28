@@ -1,4 +1,4 @@
-### Course: HT19 Analysis-of-next-generation-sequencing-data (SC00024)
+### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
 <hr>
 
 **The purpose of this exercise is to introduce you to common tools to 
@@ -36,7 +36,7 @@ This file contains the paths to some tools you will be using. Have a look if you
 ***
 ### Next: [QC II: Quality check](https://github.com/bcfgothenburg/HT19/wiki/NGS-QC-II:-Quality-check)
 
-### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
+### Home: [Analysis of next generation sequencing data (F19H0079)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
 
 ***
 
