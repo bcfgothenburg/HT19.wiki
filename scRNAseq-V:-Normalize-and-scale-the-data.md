@@ -20,3 +20,6 @@ Save the top 10 genes by running this command `top10 <- head(VariableFeatures(pb
 Now its time to scale the data as an pre-process step before PCA. 
 
 5. Scale the data using `ScaleData()`. It will by default scale all genes in the dataset. 
+
+* [Next: Dimensional reduction](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VI:-Dimensional-Reduction-using-PCA)
+* [Previous: Quality control and filtering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-III:-QC---quality-control-and-filtering)
