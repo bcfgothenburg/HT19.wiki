@@ -1,4 +1,4 @@
-### Course: HT19 Gene expression analysis using R (F19H0049)
+### Course: Gene expression analysis using R (F19H0049)
 <hr>
 
   * [Instructions](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-I:-Instructions) 
@@ -12,7 +12,8 @@
 
 ***
 
-### Home: [R programming applied to genomic data (F19H0049)](https://github.com/bcfgothenburg/HT19/wiki/R-programming-applied-to-genomic-data)
+### Home: [Gene expression analysis using R (F19H0049)](https://github.com/bcfgothenburg/HT19/wiki/R-programming-applied-to-genomic-data)
 
+***
 _Developed by Marcela Dávila, 2017._
 _Revised by Malin Östensson and Sanna Abrahamsson, 2018_
