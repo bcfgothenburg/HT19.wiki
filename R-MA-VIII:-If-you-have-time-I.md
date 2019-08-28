@@ -111,7 +111,7 @@ colnames(design) <- c("Intercept","corn2","corn5","corn10")
     2.  Using the `data.frame` created above using `topTable()`, create
         a volcano plot with the function `EnhancedVolcano()`. Use p-values and logFC from the top table for 10 ml/kg corn oil.
     3. By default, `EnhancedVolcano` sets a cutoff on (unadjusted)
-        p-values at \(10^{-6}\). Find out which cutoff corresponds to
+        p-values at 10<sup>-6</sup>. Find out which cutoff corresponds to
         adjusted p-value \< 0.05, and adjust the plot.
     4.  The default cutoff for logFC is \(\pm 1\). Now adjust this
         cutoff to 1.5 in the plot.
