@@ -23,3 +23,6 @@ Have a good look at the scatter plots and try to decide on where you want to put
 1. Filter out the cells using the thresholds you decided on based on the plots. Use the Seurat function `subset()` to do this. 
 
 Q. How many cells and genes do we have left in our dataset?
+
+* [Next: Normalization and scaling](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-V:-Normalize-and-scale-the-data)
+* [Previous: Load dataset](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-II:-Load-dataset)
