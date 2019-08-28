@@ -95,3 +95,10 @@ targets
 ### Next: [Quality control](https://github.com/bcfgothenburg/HT19/wiki/R-MA-IV:-Quality-control)  
 ### Previous: [Install and load packages](https://github.com/bcfgothenburg/HT19/wiki/R-MA-II:-Install-and-load-packages)
 ### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R) 
+***
+
+_Developed by Arvid Sondén 2016_
+
+_Revised by Maria Nethander 2017_
+
+_Revised by Malin Östensson 2019_
