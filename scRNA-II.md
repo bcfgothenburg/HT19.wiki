@@ -1,0 +1,14 @@
+# scRNAseq II: Load dataset
+
+For this analysis we will be using the 9K brain-cells dataset (download needs registration) from the E18 Mouse. The data was created by 10X.    
+Get the folder filtered_gene_bc_matrices.tar.gz from ???. Put it in you folder of choice and then `tar xvzf` to unzip the folder.     
+
+1. Read in the count data into R using the Seurat function `Read10X()`.     
+
+2. Look at the data to see the structure and dimensions.
+
+3. Create a Seurat object where counts and all metadata will be stored using `createSeuratObject()`. When creating the object, remove genes that are expressed in fewer than 3. cell, and remove cells that have less then 200 genes expressed. You can change the numbers if you want.   
+
+4. Take a look at the object again. 
+
+Q. How many genes and cells where removed?
