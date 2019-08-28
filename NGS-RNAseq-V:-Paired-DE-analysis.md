@@ -101,7 +101,7 @@ head(res_DPN_paired[order(res_DPN_paired$padj),], 10)
 
 >Q11. Do you find any significant DEG now when using this paired design instead? 
 
->Q18. Generate a histogram of the adjusted values for this paired design and compare it to the one from the previous design. Why are they different?
+>Q12. Generate a histogram of the adjusted values for this paired design and compare it to the one from the previous design. Why are they different?
 
 You can also check differences between the two treatments **DPN** and **OHT** using the contrast argument:
 
@@ -115,7 +115,7 @@ And check statistically significant genes:
 res_DPN_OHT_paired_sig <- res_DPN_OHT_paired[ which(res_DPN_OHT_paired$padj < 0.01), ]
 res_DPN_OHT_paired_sig
 ```
->Q12. How many genes have a adjusted p-value < 0.01?
+>Q13. How many genes have a adjusted p-value < 0.01?
 
 You can also generate an ``MA plot`` to visualize the log2 fold changes vs the mean normalized counts of all genes (dots in the plot), where a red dot shows statistically significant genes:
 
