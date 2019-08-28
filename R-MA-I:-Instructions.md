@@ -1,3 +1,6 @@
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
+
 This is an exercise in Microarray Expression Analysis. To pass this part
 of the course you need to hand in a short report from this lab. Five of
 the exercises in this lab (question number 2-4 under Quality Control and
