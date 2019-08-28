@@ -1,4 +1,4 @@
-### Course: HT19 Analysis-of-next-generation-sequencing-data (SC00024)
+### Course: Analysis-of-next-generation-sequencing-data (F19H0079)
 <hr>
 
 ## Time course analysis (DESeq2)
@@ -150,6 +150,6 @@ pheatmap(mat, breaks=seq(from=-thr, to=thr, length=101),cluster_col=FALSE)
 
 ***
 ### Previous: [RNAseq V: Paired DE analysis](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-V-Paired-DE-analysis)
-### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT18/wiki/Analysis-of-next-generation-sequencing-data)
+### Home: [Analysis of next generation sequencing data (F19H0079)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
 ***
 _Developed by Katarina Truvé, 2018_
