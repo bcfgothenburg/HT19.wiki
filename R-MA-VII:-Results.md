@@ -1,4 +1,5 @@
-## Results
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 1.  The `topTable()` function can be used to look at the top-ranked
     genes. You can use the number argument to extract more rows. The
