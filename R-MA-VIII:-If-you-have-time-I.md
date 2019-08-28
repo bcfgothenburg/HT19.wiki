@@ -1,4 +1,5 @@
-## If you have time I
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 <!--Agilent rat data downloaded from 
 http://www.ebi.ac.uk/arrayexpress/experiments/E-GEOD-33005/
