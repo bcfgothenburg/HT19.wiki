@@ -20,3 +20,7 @@ Now its time to determine how many PCs to use for downstream analysis. To many P
 5. Plot an elbow plot using function `ElbowPlot()`.
 
 Q. How many PCs would you decide to continue with?
+
+
+* [Next: Clustering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VII:-Clustering)
+* [Previous: Normalization and scaling](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-V:-Normalize-and-scale-the-data)
