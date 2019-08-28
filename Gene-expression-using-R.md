@@ -1,5 +1,4 @@
-### SC00034: HT19 Gene expression analysis using R
-
+### Course: Gene expression analysis using R (F19H0049)
 
 Some exercises for the course:
 
