@@ -119,7 +119,7 @@ colnames(design) <- c("Intercept","corn2","corn5","corn10")
 
 
 ***
-### Next: [If you have time II](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VIII:-If-you-have-time2) 
+### Next: [If you have time II](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VIII:-If-you-have-time-II) 
 ### Previous: [Results](https://github.com/bcfgothenburg/HT19/wiki/R-MA-VII:-Results) 
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
 ***
