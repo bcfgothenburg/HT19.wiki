@@ -10,7 +10,7 @@
 
 ## The Data
 
-Our data involves exome sequencing data from an affected individuala with Alpers syndrome (which is a progressive neurodegenerative disorder) and one control sample from a healthy individual.
+Our data involves exome sequencing data from an affected individual with Alpers syndrome (which is a progressive neurodegenerative disorder) and one control sample from a healthy individual.
 
 You can find the article [here](http://onlinelibrary.wiley.com/doi/10.1002/mgg3.115/full).
 
