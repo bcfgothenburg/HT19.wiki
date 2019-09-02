@@ -1,4 +1,5 @@
-# scRNAseq VIII: Differential Expression
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 When you are satisfied with the clusters you have, then it's time to do differential expression. You can find marker genes for one cluster compared to another, but also for one clusters compared to all the other clusters. 
 
@@ -15,5 +16,9 @@ Q1 Do any of your cluster correspond to a specific cell type?
 
 Well done everyone! Now you have a good understanding about what information you can get from singe-cell RNA-seq.
 
-* [Back to start scRNAseq](https://github.com/bcfgothenburg/HT19/wiki/R-scRNAseq)
-* [Previous: Clustering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VII:-Clustering)
+***
+### Home: [scRNAseq](https://github.com/bcfgothenburg/HT19/wiki/R-scRNAseq)
+### Previous: [Clustering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VII:-Clustering)
+
+***
+_Developed by Vanja Börjesson, 2019._
