@@ -1,3 +1,6 @@
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
+
 * [Install and load packages](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-I:-Install-and-load-packages)
 * [Load dataset](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-II:-Load-dataset)
 * [Quality control and filtering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-III:-QC---quality-control-and-filtering)
@@ -7,8 +10,7 @@
 * [Differential expression](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VIII:-Differential-Expression)
 
 
-
-### Home: [Gene expression analysis using R](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
+### Home: [Gene expression analysis using R (F19H0049)](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
 
 
 *Developed by Vanja Börjesson*
