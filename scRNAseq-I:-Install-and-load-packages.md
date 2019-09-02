@@ -1,3 +1,7 @@
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
+
+
 # scRNAseq I: Install and load packages
 
 There are many software packages for analyzing single cell RNA data; Monocle, Scanpy, SLICER, slingshot, and many more. The software we will use today is the most common one, Seurat. Seurat takes a count matrix as input and uses several statistical methods to perform clustering and differential expression on the data.
