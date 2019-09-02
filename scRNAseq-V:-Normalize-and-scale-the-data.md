@@ -1,4 +1,5 @@
-# scRNAseq V: Normalize and scale the data 
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 Now let's normalize the data so that we can compare the cells to each other. 
 
@@ -21,5 +22,9 @@ Now its time to scale the data as an pre-process step before PCA.
 
 5. Scale the data using `ScaleData()`. It will by default scale all genes in the dataset. 
 
-* [Next: Dimensional reduction](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VI:-Dimensional-Reduction-using-PCA)
-* [Previous: Quality control and filtering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-III:-QC---quality-control-and-filtering)
+***
+### Next: [Dimensional reduction](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VI:-Dimensional-Reduction-using-PCA)
+### Previous: [Quality control and filtering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-III:-QC---quality-control-and-filtering)
+
+***
+_Developed by Vanja Börjesson, 2019._
