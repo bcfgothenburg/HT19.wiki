@@ -13,4 +13,4 @@
 ### Home: [Gene expression analysis using R (F19H0049)](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
 
 
-*Developed by Vanja Börjesson*
+_Developed by Vanja Börjesson, 2019._
