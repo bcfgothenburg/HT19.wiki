@@ -11,7 +11,7 @@ There are many software packages for analyzing single cell RNA data; Monocle, Sc
 
 ***
 ### Next: [Load dataset](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-II:-Load-dataset)   
-### Home: [Go back](https://github.com/bcfgothenburg/HT19/wiki/Gene-expression-using-R)
+### Home: [Go back](https://github.com/bcfgothenburg/HT19/wiki/R-scRNAseq)
 
 ***
 _Developed by Vanja Börjesson, 2019._
