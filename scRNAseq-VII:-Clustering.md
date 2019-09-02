@@ -1,4 +1,5 @@
-# scRNAseq VII: Clustering
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 Now it's time to cluster our cells. Seurat uses a graph-based method to cluster the cells based on the PCs you choose to use. Here, you can always go back and try with different number of PCs to get slightly different results. Depends on the biological question you have. More PCs might find rare subtypes of cells, but might also add some noise to your analysis. 
 
@@ -14,5 +15,9 @@ Visualize the clusters using non-linear dimensional reduction techniques tSNE an
 
 Q. What resolution do you think was the best one? And why?
 
-* [Next: Differential Expression](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VIII:-Differential-Expression)
-* [Previous: Dimensional reduction](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VI:-Dimensional-Reduction-using-PCA)
+***
+### [Next: Differential Expression](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VIII:-Differential-Expression)
+### [Previous: Dimensional reduction](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VI:-Dimensional-Reduction-using-PCA)
+
+***
+_Developed by Vanja Börjesson, 2019._
