@@ -1,4 +1,5 @@
-# scRNAseq VI: Dimensional Reduction using PCA
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 New its time to reduce the dimensions on the scaled data and visualize the data.  
 
@@ -22,5 +23,9 @@ Now its time to determine how many PCs to use for downstream analysis. To many P
 Q. How many PCs would you decide to continue with?
 
 
-* [Next: Clustering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VII:-Clustering)
-* [Previous: Normalization and scaling](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-V:-Normalize-and-scale-the-data)
+***
+### Next: [Clustering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-VII:-Clustering)
+### Previous: [Normalization and scaling](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-V:-Normalize-and-scale-the-data)
+
+***
+_Developed by Vanja Börjesson, 2019._
