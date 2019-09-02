@@ -1,4 +1,5 @@
-# scRNAseq III: QC - quality control and filtering
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 This is a very important step in the analysis. It is here you remove most of the cells and genes that can create biases due to cell duplicates, cell lysis and cells with very few reads in total. The best way of getting to know your data is by plotting. 
 
@@ -24,5 +25,9 @@ Have a good look at the scatter plots and try to decide on where you want to put
 
 Q. How many cells and genes do we have left in our dataset?
 
-* [Next: Normalization and scaling](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-V:-Normalize-and-scale-the-data)
-* [Previous: Load dataset](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-II:-Load-dataset)
+***
+### Next: [Normalization and scaling](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-V:-Normalize-and-scale-the-data)
+### Previous: [Load dataset](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-II:-Load-dataset)
+
+***
+_Developed by Vanja Börjesson, 2019._
