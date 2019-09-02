@@ -1,4 +1,5 @@
-# scRNAseq II: Load dataset
+### Course: Gene expression analysis using R (F19H0049)
+<hr>
 
 For this analysis we will be using the 9K brain-cells dataset (download needs registration) from the E18 Mouse. The data was created by 10X.    
 Get the folder filtered_gene_bc_matrices.tar.gz from ???. Put it in you folder of choice and then `tar xvzf` to unzip the folder.     
@@ -13,5 +14,8 @@ Get the folder filtered_gene_bc_matrices.tar.gz from ???. Put it in you folder o
 
 Q. How many genes and cells where removed?
 
-* [Next: Quality control and filtering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-III:-QC---quality-control-and-filtering)
-* [Previous: Install and load packages](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-I:-Install-and-load-packages)
+***
+### Next: [Quality control and filtering](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-III:-QC---quality-control-and-filtering)
+### Previous: [Install and load packages](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq-I:-Install-and-load-packages)
+
+_Developed by Vanja Börjesson, 2019._
