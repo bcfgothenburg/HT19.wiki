@@ -10,7 +10,7 @@ The same samples (``HCC1143`` and ``HCC1954``) have been analyzed, but in additi
 Create symbolic links to the filtered somatic mutations and the filtered somatic mutations annotated with ``Annovar`` input files:
 
 ```
-ln -s $data/wgs/HCC1143.final.vcf  HCC1143.final.vcf
+ln -s $data/wgs/HCC1143.final.vcf HCC1143.final.vcf
 ln -s $data/wgs/HCC1954.final.vcf HCC1954.final.vcf
 ln -s $data/wgs/HCC1143.avinput.variant_function HCC1143.avinput.variant_function
 ln -s $data/wgs/HCC1143.avinput.exonic_variant_function HCC1143.avinput.exonic_variant_function
