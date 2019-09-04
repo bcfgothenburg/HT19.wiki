@@ -43,9 +43,11 @@ java -jar $GATK_HOME/GenomeAnalysisTK.jar -T METHOD --help
 Run ``RealignerTargetCreator`` with the following options:
 
 ```
-java -jar $GATK_HOME/GenomeAnalysisTK.jar -T RealignerTargetCreator \
+java -jar $GATK_HOME/GenomeAnalysisTK.jar \
+   -T RealignerTargetCreator \
    -R $bundle/human_g1k_v37.fasta \
-   -L 17:1000000-9000000 -I sampleid.normal.RG.bam \
+   -L 17:1000000-9000000 \
+   -I sampleid.normal.RG.bam \
    -I sampleid.tumor.RG.bam \
    -known $bundle/1000G_phase1.indels.b37.vcf \
    -known $bundle/Mills_and_1000G_gold_standard.indels.b37.vcf \
