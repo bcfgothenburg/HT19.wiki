@@ -79,7 +79,7 @@ res_DPN <-results(dst,name="treatment_DPN_vs_Control")    # extracting DPN_vs_Co
 head(res_DPN[order(res_DPN$padj),], 10)                   # look at 10 most associated for DPN treatment
 ```
 
->Q10. Do you find any significantly (padj < 0.05) differentially expressed genes?
+>Q1. Do you find any significantly (padj < 0.05) differentially expressed genes?
 
 Another way to visualize the amount of significant genes is by plotting a histogram of the adjusted pvalues:
 
@@ -99,9 +99,9 @@ res_DPN_paired <-results(dsp,name="treatment_DPN_vs_Control")
 head(res_DPN_paired[order(res_DPN_paired$padj),], 10)
 ```
 
->Q11. Do you find any significant DEG now when using this paired design instead? 
+>Q2. Do you find any significant DEG now when using this paired design instead? 
 
->Q12. Generate a histogram of the adjusted values for this paired design and compare it to the one from the previous design. Why are they different?
+>Q3. Generate a histogram of the adjusted values for this paired design and compare it to the one from the previous design. Why are they different?
 
 You can also check differences between the two treatments **DPN** and **OHT** using the contrast argument:
 
@@ -115,7 +115,7 @@ And check statistically significant genes:
 res_DPN_OHT_paired_sig <- res_DPN_OHT_paired[ which(res_DPN_OHT_paired$padj < 0.01), ]
 res_DPN_OHT_paired_sig
 ```
->Q13. How many genes have a adjusted p-value < 0.01?
+>Q4. How many genes have a adjusted p-value < 0.01?
 
 You can also generate an ``MA plot`` to visualize the log2 fold changes vs the mean normalized counts of all genes (dots in the plot), where a red dot shows statistically significant genes:
 
