@@ -19,16 +19,16 @@ library("fission")
 data("fission")                                          #load specified dataset
 fission
 ```
->Q14. What information do you have in the columns of the dataset fission?
+>Q1. What information do you have in the columns of the dataset fission?
 
->Q15. How many genes are there in the dataset?
+>Q2. How many genes are there in the dataset?
 
 And then find out some more about the column data:
 
 ```r
 data.frame(colData(fission))
 ```
->Q16. At how many time-points was the expression measured?
+>Q3. At how many time-points was the expression measured?
 
 Remember it is important that the samples IDs are in the same order in colData and in the dataset. Look at all colnames and compare to colData rows.
 
@@ -38,7 +38,7 @@ rownames(colData(fission))
 all(colnames(fission) == rownames(colData(fission)))
 ```
 
->Q17. Are the IDs in the same order?
+>Q4. Are the IDs in the same order?
 
 We will first use a simple design where we just compare mutants and wild type not taken into account differences at specific time points:
 
@@ -56,7 +56,7 @@ res$symbol <- mcols(dds)$symbol
 head(res[order(res$padj),], 10)
 ```
 
->Q18. Is the *_atf21_* gene, known to be affected, among the differentially expressed? 
+>Q5. Is the *_atf21_* gene, known to be affected, among the differentially expressed? 
 
 Now we will transform data in a form that make it more suitable for clustering and visualisation:
 
@@ -83,7 +83,7 @@ plotPCA( vsd, intgroup = c( "strain")) -> p3
 grid.arrange(p1,p2,p3)
 ```
 
->Q19. Try to analyze the plots. What can you conclude about the data? 
+>Q6. Try to analyze the plots. What can you conclude about the data? 
 
 Now we will try another design formula that models the strain difference at time 0, the difference over time, and any strain-specific differences over time (the interaction term strain:minute ).
 
@@ -122,7 +122,7 @@ aes(x = as.numeric(minute), y = count, color = strain, group = strain)) +
 geom_point() + geom_smooth(se = FALSE, method = "loess") + scale_y_log10()
 ```
 
->Q20. From this plot can you explain why you didn't see "atf21" among your most differentially expressed in your previous design?
+>Q7. From this plot can you explain why you didn't see "atf21" among your most differentially expressed in your previous design?
 
 If you want to look at differences for the specific time points you can a Wald test using the test argument:
 
@@ -145,7 +145,7 @@ mat[mat > thr] <- thr
 pheatmap(mat, breaks=seq(from=-thr, to=thr, length=101),cluster_col=FALSE)
 ```
 
->Q21. Look at foldchanges between 0 and 15 min in the heatmap. Which 4 genes have the highest difference in foldchange at this timepoint between mutants and wild type?
+>Q8. Look at foldchanges between 0 and 15 min in the heatmap. Which 4 genes have the highest difference in foldchange at this timepoint between mutants and wild type?
 
 
 ***
