@@ -47,8 +47,8 @@ Have a look a the files created.
 >Q. Was there any improvement in the quality of the reads? Which tool do you think performed better? Remember that you can use ``multiqc`` if you want to compile all the results.
 
 ***
-### Previous: [QC III: Library composition](https://github.com/bcfgothenburg/HT19/wiki/NGS-QC-III:-Library-composition)
 ### Home: [Analysis of next generation sequencing data (F19H0079)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
+### Previous: [QC III: Library composition](https://github.com/bcfgothenburg/HT19/wiki/NGS-QC-III:-Library-composition)
 ***
 
 _Created by Marcela Dávila, 2017._
