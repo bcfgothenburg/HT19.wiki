@@ -30,7 +30,7 @@ OHT:
 | 24h  | SRS308869 | SRS308875 | SRS308881 | SRS308886 | 
 | 48h  | SRS308870 | SRS308876 | SRS308882 | SRS308887 | 
 
-Copy the files ``Para_samples.txt`` and ``counts_para.txt`` from ``/home/teacher11/Analysis_of_NGS_data_RNA_seq/DE`` to your local computer. Remember you can use ``scp <origin> <target>``.
+Copy the files ``Para_samples.txt`` and ``counts_para.txt`` from ``/home/teacher11/rnaseq/DE`` to your local computer. Remember you can use ``scp <origin> <target>``.
 
 Start ``R`` in your local computer.
 
