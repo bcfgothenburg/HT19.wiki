@@ -6,8 +6,10 @@
 We will now look at a another dataset, that you can download from bioconductor. In the R terminal type:
 
 ```r
-source("https://bioconductor.org/biocLite.R")
-biocLite("fission")
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("fission")
 ```
 
 In this example yeast was exposed to oxidative stress, and half of the samples contained a deletion of a locus that affects expression levels of the *_atf21_* gene. 
@@ -15,6 +17,7 @@ In this example yeast was exposed to oxidative stress, and half of the samples c
 Load the data ``fission`` into R and look at the data:
 
 ```r
+library(DESeq2)
 library("fission")
 data("fission")                                          #load specified dataset
 fission
