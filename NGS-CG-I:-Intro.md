@@ -60,7 +60,7 @@ ln -s $data/chr17/HCC1954.normal.bam HCC1954.normal.bam
 ln -s $data/chr17/HCC1954.tumor.bam HCC1954.tumor.bam
 ```
 
-List the content of your ``canced_dir`` and inspect what you have there before continuing.
+List the content of your ``cancer_dir`` and inspect what you have there before continuing.
 
 
 ***
