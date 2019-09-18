@@ -2,7 +2,8 @@
 <hr>
 
 The aim of this exercise is for you to get an understanding of and practice in analyzing scRNA seq data. 
-Write a short report on what you did in this exercise. Briefly describe and motivate every step including what parameters you used for filtering, clustering etc. You do not need to answer and include the questions from exercise in the report. However, they might give you a better understanding of the analysis.          
+
+Write a short report on what you did in this exercise. Briefly describe and motivate every step including what parameters you used for filtering, clustering etc. Include figures to explain your arguments and conclusions. You do not need to answer and include the questions from exercise in the report. However, they might give you a better understanding of the analysis.          
 
 There are many software packages for analyzing single cell RNA data; Monocle, Scanpy, SLICER, slingshot, and many others. The software we will use today is the most common one, Seurat. Seurat takes a count matrix as input and uses several statistical methods to perform clustering and differential expression on the data.
 
