@@ -7,7 +7,7 @@ This is a very important step in the analysis. It is here you remove most of the
 
 Now do the plotting
 
-2. Look at the meta data using `head(neuron[[]])`. Use the column names when plotting.  
+2. Look at the meta data using `head(object[[]])`. Use the column names when plotting.  
 
 3. Plot the 1) number of genes (nFeature_RNA), 2) number of counts (nCount_RNA) per cell and 3) mt-percentage (percent.mt) per cell using `VlnPlot()`. If you want to plot all in the same plot then specify the column names as a list `features = c('colname','colname','colname')` and add `ncol = 3` in the end.
 
