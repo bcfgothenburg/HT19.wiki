@@ -9,7 +9,7 @@ Next we will find a subset of Genes that exhibit the most cell-to-cell variation
 
 2. Use the function `FindVariableFeatures()` to find these genes. Select `vst` as `selection.method`.   
 
-Save the top 10 genes by running this command `top10 <- head(VariableFeatures(pbmc), 10)`
+Save the top 10 genes by running this command `top10 <- head(VariableFeatures(object), 10)`
 
 3. Plot all the features and highlight the variable features in red, this is automatically done using the function `VariableFeaturePlot()`. 
 
