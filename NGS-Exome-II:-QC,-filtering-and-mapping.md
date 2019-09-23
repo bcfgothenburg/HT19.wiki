@@ -5,10 +5,10 @@ Due to limit in time, we will be working with chr11. The control sample has alre
 while the patient sample was only mapped as shown below. You will be in charge of running the last steps of the analysis for the 
 patient sample. 
 
-The data was trimmed using **``$trim_galore``** **(DON'T RUN!)**:
+The data was trimmed using ``trim_galore`` **(DON'T RUN!)**:
 
 ```
-time $trim_galore -q 20 --phred33 --fastqc --gzip --length 20 \
+time $TRIMGALORE_HOME/trim_galore -q 20 --phred33 --fastqc --gzip --length 20 \
 --paired Fastq/AS_2.chr11.R1.fastq.gz Fastq/AS_2.chr11.R2.fastq.gz  
 ```
 
@@ -17,16 +17,16 @@ time $trim_galore -q 20 --phred33 --fastqc --gzip --length 20 \
 Then, the trimmed data was mapped towards ``$chr11_ref`` using ``bwa-mem2`` **(DON'T RUN!)**:
 
 ```
-time $bwa_mem2 $chr11_ref \
+time $BWAMEME2_HOME/bwa_mem2 $chr11_ref \
 TrimGalore/AS_2.chr11.R1_val_1.fq.gz TrimGalore/AS_2.chr11.R2_val_2.fq.gz | \
-samtools view -Sb -o Alignment/AS_2.bwa.bam - &
+$SAMTOOLS_HOME/samtools view -Sb -o Alignment/AS_2.bwa.bam - &
 ```
-Metadata was added with ``$picard`` and then sorted and indexed with ``$samtools`` **(DON'T RUN!)**.
+Metadata was added with ``picard`` and then sorted and indexed with ``samtools`` **(DON'T RUN!)**.
 
 ```
-time $samtools sort -o Alignment/AS_2.bwa.sort.bam Alignment/AS_2.bwa.bam 
+time $SAMTOOLS_HOME/samtools sort -o Alignment/AS_2.bwa.sort.bam Alignment/AS_2.bwa.bam 
 
-time java -jar $picard AddOrReplaceReadGroups \
+time java -jar $PICARD_HOME/picard AddOrReplaceReadGroups \
    I=Alignment/AS_2.bwa.sort.bam \
    O=Alignment/AS_2.bwa.sort.fix.bam \
    SO=coordinate \
@@ -36,9 +36,9 @@ time java -jar $picard AddOrReplaceReadGroups \
    RGPU=AS_2 \
    RGSM=AS_2 & 
 
-$samtools index Alignment/AS_2.bwa.sort.fix.bam
+$SAMTOOLS_HOME/samtools index Alignment/AS_2.bwa.sort.fix.bam
 ```
->Q. What is the mapping rate in the sample? Is it really sequencing data from chr11?. Use ``$samtools`` or ``$picard`` 
+>Q. What is the mapping rate in the sample? Is it really sequencing data from chr11?. Use ``$SAMTOOLS_HOME/samtools`` or ``$PICARD_HOME/picard`` 
 
 
 
