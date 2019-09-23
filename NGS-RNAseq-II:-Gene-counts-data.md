@@ -26,12 +26,12 @@ Create an ``RNAseq`` folder in your home directory. Within it create the folders
 
 Create links to:
 
-1. Alignment files from ``/home/teacher11/rnaseq/Alignment`` to your ``Alignment`` directory. You can use a _**for loop**_ for this:
+1. Alignment files from ``/home/teacher5/rnaseq/Alignment`` to your ``Alignment`` directory. You can use a _**for loop**_ for this:
 
 ```
 for i in /home/teacher11/rnaseq/Alignment/*; do ln -s $i Alignment/; done
 ```
-2. Database files from ``/home/teacher11/rnaseq/db`` to your ``db`` directory. You an also use a _**for loop**_ if you want
+2. Database files from ``/home/teacher5/rnaseq/db`` to your ``db`` directory. You an also use a _**for loop**_ if you want
 
 
 As you have already performed the quality filtering and alignment steps in previous exercises, we are taking on the analysis from the alignment files. So, just to refresh our minds:
