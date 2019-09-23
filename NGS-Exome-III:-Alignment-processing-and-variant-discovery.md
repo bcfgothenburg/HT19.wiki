@@ -3,13 +3,13 @@
 
 ## PCR duplicates
 
-When dealing with variant calling, an important step is to identify possible PCR duplicates, this to remove any bias when we are doing the actual calling, for this use ``MarkDuplicates`` from ``picard`` tools. Once you have your new BAM file, don't forget to index it.
+When dealing with variant calling, an important step is to identify possible PCR duplicates, this to remove any bias when we are doing the actual calling, for this use ``MarkDuplicates`` from ``$picard`` tools. Once you have your new BAM file, don't forget to index it.
 
 ```
 java -jar $picard MarkDuplicates
 ```
 
-Generate some metrics for the most recent BAM files from both samples either with ``samtools`` (``flagstat`` and ``idxstats``) or ``picard`` (``CollectAlignmentSummaryMetrics`` and ``BamIndexStats``). Run ``multiqc`` in the Alignment directory and have a look at the report.
+Generate some metrics for the most recent BAM files from both samples either with ``$samtools`` (``flagstat`` and ``idxstats``) or ``$picard`` (``CollectAlignmentSummaryMetrics`` and ``BamIndexStats``). Run ``$multiqc`` in the Alignment directory and have a look at the report.
 
 >Q. How many duplicates do the samples have? Which sample has more sequencing reads?
 
@@ -49,7 +49,7 @@ We will use this file later. Have a look and understand the output.
 
 SNP-callers emit a number of false-positive mutations, as any prediction program. Some of these false-positives can be
 detected and rejected by various statistical tests. Filtering or flagging the variant calls
-in the VCF file is a useful step to detect such false-positives. For this run GATK's ``Variant Filtration`` using only this filtering expression:
+in the VCF file is a useful step to detect such false-positives. For this run GATK's ``VariantFiltration`` using only this filtering expression:
 
 * --filterExpression "DP < 10.0" --filterName "LowDP" 
 
