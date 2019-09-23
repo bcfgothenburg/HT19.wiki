@@ -14,17 +14,17 @@ time $trim_galore -q 20 --phred33 --fastqc --gzip --length 20 \
 
 >Q. How does the quality look like, before and after trimming? How many reads were trimmed for both the control and the patient sample? Have a look under the ``FastQC`` folder for the raw fastq files, and under the ``TrimGalore`` for the filtered fastq files.
 
-Then, the trimmed data was mapped towards ``$chr11_ref`` using ``bwa mem`` **(DON'T RUN!)**:
+Then, the trimmed data was mapped towards ``$chr11_ref`` using ``bwa-mem2`` **(DON'T RUN!)**:
 
 ```
-time bwa mem $chr11_ref \
+time $bwa_mem2 $chr11_ref \
 TrimGalore/AS_2.chr11.R1_val_1.fq.gz TrimGalore/AS_2.chr11.R2_val_2.fq.gz | \
 samtools view -Sb -o Alignment/AS_2.bwa.bam - &
 ```
-Metadata was added with ``$picard`` and then sorted and indexed with ``samtools`` **(DON'T RUN!)**.
+Metadata was added with ``$picard`` and then sorted and indexed with ``$samtools`` **(DON'T RUN!)**.
 
 ```
-time samtools sort -o Alignment/AS_2.bwa.sort.bam Alignment/AS_2.bwa.bam 
+time $samtools sort -o Alignment/AS_2.bwa.sort.bam Alignment/AS_2.bwa.bam 
 
 time java -jar $picard AddOrReplaceReadGroups \
    I=Alignment/AS_2.bwa.sort.bam \
@@ -36,9 +36,9 @@ time java -jar $picard AddOrReplaceReadGroups \
    RGPU=AS_2 \
    RGSM=AS_2 & 
 
-samtools index Alignment/AS_2.bwa.sort.fix.bam
+$samtools index Alignment/AS_2.bwa.sort.fix.bam
 ```
->Q. What is the mapping rate in the sample? Is it really sequencing data from chr11?. Use ``samtools`` or ``picard`` 
+>Q. What is the mapping rate in the sample? Is it really sequencing data from chr11?. Use ``$samtools`` or ``$picard`` 
 
 
 
