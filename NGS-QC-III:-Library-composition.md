@@ -26,7 +26,7 @@ Create a directory called ``db``, follow the following steps within that directo
 
   1. Download ``Leishmania_infantum_jpcm5.ASM287v2.dna.toplevel.fa.gz`` which contains all chromosomes for this protist with ``wget webaddress``
 
-  1. Build the bowtie2 index using ``bowtie2-build -h``
+  1. Build the bowtie2 index using ``$BOWTIE2_HOME/bowtie2-build -h``
 
   1. Check that ``*bt2`` files are created
 
@@ -42,11 +42,9 @@ Now that we have all the data needed, we need to tell ``fastq_screen`` where it 
 
   ``DATABASE<tab>Leishmania<tab>/your_home_directory/db/Leishmania_infantum_jpcm5.ASM287v2.dna.toplevel.fa``
 
-Create a directory called ``FastQScreen`` and save the results of your samples there. 
+Create a directory called ``FastQScreen`` and run ``$FASTQSCREEN_HOME/fastq_screen``, selecting the flags you think are important. Don't forget to use ``bowtie2`` as aligner.
 
-_``fastq_screen`` has not been installed globally, so type **``$fastq_screen``**, this variable contains the path where the tool was installed. This is set in the .bashrc file you copied and sourced at the beginning of the practical._
-
-Once you are done, you can run ``multiqc`` on the ``FastQScreen`` to gather your output files, or look at the original files. 
+Once you are done have look at the output files.
 
 >Q. Do you have any contamination in your samples? Does the composition of the samples make sense?
 
