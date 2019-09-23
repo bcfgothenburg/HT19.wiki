@@ -26,7 +26,7 @@ Metadata was added with ``picard`` and then sorted and indexed with ``samtools``
 ```
 time $SAMTOOLS_HOME/samtools sort -o Alignment/AS_2.bwa.sort.bam Alignment/AS_2.bwa.bam 
 
-time java -jar $PICARD_HOME/picard AddOrReplaceReadGroups \
+time java -jar $PICARD_HOME/picard.jar AddOrReplaceReadGroups \
    I=Alignment/AS_2.bwa.sort.bam \
    O=Alignment/AS_2.bwa.sort.fix.bam \
    SO=coordinate \
@@ -38,7 +38,7 @@ time java -jar $PICARD_HOME/picard AddOrReplaceReadGroups \
 
 $SAMTOOLS_HOME/samtools index Alignment/AS_2.bwa.sort.fix.bam
 ```
->Q. What is the mapping rate in the sample? Is it really sequencing data from chr11?. Use ``$SAMTOOLS_HOME/samtools`` or ``$PICARD_HOME/picard`` 
+>Q. What is the mapping rate in the sample? Is it really sequencing data from chr11?. Use ``$SAMTOOLS_HOME/samtools`` or ``$PICARD_HOME/picard.jar`` 
 
 
 
