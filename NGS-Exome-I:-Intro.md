@@ -30,7 +30,7 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
 Set the environment:
 
 ```
-   cp /home/teacher3/.bashrc .
+   cp /home/teacher4/.bashrc .
    source .bashrc
 ```
 
