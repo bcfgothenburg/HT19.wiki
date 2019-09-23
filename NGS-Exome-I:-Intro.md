@@ -34,7 +34,7 @@ Set the environment:
    source .bashrc
 ```
 
-Copy and untar ``exome.tar.gz`` from ``/home/teacher3/``. Have a look at the different folders.
+Copy and untar ``exome.tar.gz`` from ``/home/teacher4/``. Have a look at the different folders.
 
 
 
