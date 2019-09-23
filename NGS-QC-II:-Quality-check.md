@@ -17,16 +17,16 @@ ln -s file1 link1
 
 Create a directory called ``FastQC``
 
-Run FastQC on your samples. (Remember that you can run any tool using ``-h`` to check how to run it):
+Run ``FastQC`` on your samples. (Remember that you can run any tool using ``-h`` to check how to run it):
 
 ```
-fastqc -h
+$FASTQ_HOME/fastqc -h
 ```
 Once you are done, inspect the ``html`` files and fill in this [table](https://docs.google.com/spreadsheets/d/14fhvwTuoLlJ3kkyyTQUgOBhed9Ugzh8COOuXxisKGu8/edit?usp=sharing).
 
 As you noticed, it is a little tedious to inspect every output file one by one. [MultiQC](http://multiqc.info/) is a tool that summarizes different types of analysis into a single report.
 
-Run ``multiqc -h`` to know how to run the tool. Run it and inspect the output file.
+Run ``$MULTIQC_HOME/multiqc -h`` to know how to run the tool. Run it and inspect the output file.
 
 
 ***
