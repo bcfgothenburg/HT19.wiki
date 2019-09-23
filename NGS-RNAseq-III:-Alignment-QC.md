@@ -11,15 +11,15 @@ Go into your ``Alignment`` directory.
 Create ``index`` files, ``flagstat`` files and ``idxstat`` files for each sample. Remember that we can use a _**loop**_ to run a command on multiple samples. See below how you can do it for the ``flagstat`` command. Try this using the ``index`` and the ``idxstat`` commands as well. 
 
 ```
-for i in  *.bam; do samtools flagstat $i > ${i%.bam}.flagstat; done
+for i in  *.bam; do $SAMTOOLS_HOME/samtools flagstat $i > ${i%.bam}.flagstat; done
 ```
-Run also ``FastQC``. When all these statistic reports are generated, merge them using ``multiqc``. Have a look at the multiqc output.
+Run also ``$FASTQC_HOME/fastqc``. When all these statistic reports are generated, merge them using ``$MULTIQC_HOME/multiqc``. Have a look at the multiqc output.
 
 >Q2. Which sample has the largest amount of total reads? How many reads? 
 
 >Q3. What is the overall sequencing quality? 
 
-The header of the alignment file contains information of used chromosomes, as well as command lines used to generate the ``BAM`` file among others. This can be handy if you don't know how the alignment was created. Use ``samtools view`` with the ``-H`` flag to display the header. 
+The header of the alignment file contains information of used chromosomes, as well as command lines used to generate the ``BAM`` file among others. This can be handy if you don't know how the alignment was created. Use ``$SAMTOOLS_HOME/samtools view`` with the ``-H`` flag to display the header. 
 
 >Q4. Which aligner was used to map the reads? 
 
@@ -29,11 +29,11 @@ The header of the alignment file contains information of used chromosomes, as we
 
 The script ``infer_experiment.py`` from ``RSeQC`` is really handy when you want information about what kind of library protocol has been used (paired end, single end, stranded, non stranded). 
 
-Run the script ``infer_experiment.py`` on your alignments. You will need a reference gene model (-r), ``hg19_RefSeq.bed`` has the annotation for all genes, but since we are just focusing on ``chr21``, it will be quicker to have a subset of the ``bed`` file. Create a new file with only genes belonging to ``chr21`` and call it ``hg19_RefSeq_chr21.bed``. Remember to use a _for loop_ to automate your analysis.
+Run the script ``$SUBREAD_HOME/infer_experiment.py`` on your alignments. You will need a reference gene model (-r), ``hg19_RefSeq.bed`` has the annotation for all genes, but since we are just focusing on ``chr21``, it will be quicker to have a subset of the ``bed`` file. Create a new file with only genes belonging to ``chr21`` and call it ``hg19_RefSeq_chr21.bed``. Remember to use a _for loop_ to automate your analysis.
 
 >Q5. What RNA-seq experiment design did you infer?. You can check the documentation if you need help to interpret the results
 
-Sometimes you can have problems with the RNA being fragmented (e.g degraded). You can detect this by having more coverage over the RNA at one end compared to the other. You can display this using ``geneBody_coverage.py``. The fragmentation analysis is really slow (it will take around 30 mins to complete on our small dataset). To save time run the script in the background and return to have a look when it is done. 
+Sometimes you can have problems with the RNA being fragmented (e.g degraded). You can detect this by having more coverage over the RNA at one end compared to the other. You can display this using ``$SUBREAD_HOME/geneBody_coverage.py``. The fragmentation analysis is really slow (it will take around 30 mins to complete on our small dataset). To save time run the script in the background and return to have a look when it is done. 
 
 _Note: To run in the background use the ``&`` at the end of you command, for instance if you would like to ``sort`` a ``bam`` file in the background_:
 
@@ -42,7 +42,7 @@ samtools sort my_sample.bam &
 ```
 >Q6. Do you think we have a problem with fragmentation? Have a look at the ``curves.pdf`` plot
 
-Another useful metric is to know where the reads have mapped. Since RNAseq data targets mRNA, we do not expect to have a lot of sequencing data in introns for instance. Use ``read_distribution.py`` on our ``bam`` files.
+Another useful metric is to know where the reads have mapped. Since RNAseq data targets mRNA, we do not expect to have a lot of sequencing data in introns for instance. Use ``$SUBREAD_HOME/read_distribution.py`` on our ``bam`` files.
 
 >Q7. Which feature has the most reads, does that correlate with the type of sequencing we have?
 
