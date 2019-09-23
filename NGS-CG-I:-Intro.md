@@ -30,9 +30,9 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
 Set the environment by adding the following paths to your ``.bashrc`` (located in your home directory). You can open the file with any word editor and copy/paste the paths:
 
 ```
-PICARD_HOME=/home/erik/bin/picard-tools-1.65
-GATK_HOME=/home/marcela/bin/GATK
-ANNOVAR_HOME=/home/teacher2/cancer_genomics/annovar
+PICARD_HOME=$bin
+GATK_HOME=$bin/GATK_3.5
+ANNOVAR_HOME=$bin/annovar_2018
 bundle=/home/teacher2/cancer_genomics/bundle
 data=/home/teacher2/cancer_genomics/data
 scripts_dir=/home/teacher2/cancer_genomics/scripts
