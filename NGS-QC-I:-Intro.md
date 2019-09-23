@@ -24,14 +24,24 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
     ssh -Y your_account@remote_server
 ```
 
-Set the environment by:
+Set the environment by opening your ``.bashrc`` file in a text editor. Then copy the following paths (location of the programs we will be using):
 
 ```
-   cp /home/teacher3/.bashrc .
-   source .bashrc
+FASTQC_HOME=$bin/FastQC
+MULTIQC_HOME=$bin
+BOWTIE2_HOME=$bin/bowtie2-2.3.5.1-linux-x86_64
+FASTQSCREEN_HOME=$bin/fastq_screen_v0.14.0
+FASTX_HOME=$bin/fastx_toolkit_0.0.13
+CUTADAPT_HOME=$bin/../.local/bin
+TRIMGALORE_HOME=$bin/TrimGalore-0.6.4
+PRINSEQ_HOME=$bin/prinseq-lite-0.20.4
 ```
 
-This file contains the paths to some tools you will be using. Have a look if you want.
+When you have modified your ``.bashrc`` file, reload it with this command (this needs to be done in every open terminal window):
+
+```
+source .bashrc
+```
 
 ***
 ### Next: [QC II: Quality check](https://github.com/bcfgothenburg/HT19/wiki/NGS-QC-II:-Quality-check)
