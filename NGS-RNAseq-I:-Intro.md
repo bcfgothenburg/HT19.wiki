@@ -19,6 +19,18 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
     ssh -X your_account@rudy.biomedicine.gu.se
 ```
 
+Set the environment by adding the following paths to your ``.bashrc`` file:
+
+```
+SAMTOOLS_HOME=$bin/samtools-1.9/bin
+MULTIQC_HOME=$bin
+SUBREAD_HOME=$bin/../.local/bin
+SUBREADFC_HOME=$bin/subread-2.0.0-Linux-x86_64/bin
+```
+Reload your ``.bashrc`` with the ``source`` command.
+
+
+
 ***
 ### Next: [RNAseq II: Gene counts data](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-II:-Gene-counts-data)
 ### Home: [Analysis of next generation sequencing data (F19H0079)](https://github.com/bcfgothenburg/HT19/wiki/Analysis-of-next-generation-sequencing-data)
