@@ -58,7 +58,7 @@ Let's use the [``picard tools``](http://broadinstitute.github.io/picard/) for so
 To run ``picard``:
 
 ```
-java -jar $PICARD_HOME/picard program_name
+java -jar $PICARD_HOME/picard.jar program_name
 ```
 To see the list of subprograms, run without the ``program_name``.
 
