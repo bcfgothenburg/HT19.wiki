@@ -19,7 +19,7 @@ This a collection of command line tools that preprocess FASTA/FASTQ files. We ca
 trim based on quality, etc. 
 
 Create a directory called ``Filter_fastx`` and save the results from this section there. 
-Make use of: ``fastx_clipper``, ``fastq_quality_filter`` and ``fastq_quality_trimmer``. Use ``AGATCGGAAGAGC`` as an adapter sequence.
+Make use of: **``$fastx_clipper``**, **``$fastq_quality_filter``** and **``$fastq_quality_trimmer``**. Use ``AGATCGGAAGAGC`` as an adapter sequence.
 
 Have a look a the files created.
 
@@ -29,7 +29,7 @@ Have a look a the files created.
 This is a wrapper for quality and adapter trimming, and makes use of ``Cutadapt`` and ``FastQC`` on the fly.
 
 Create a directory called ``Filter_galore`` and save the results from this section there.
-Run **$trim_galore** with ``--fastqc`` so you get the FastQC plots. 
+Run **$trim_galore** with ``--fastqc`` so you get the FastQC plots and specify the path to our ``cutadapt`` installation (defined in the ``.bashrc`` as **``$cutadapt``**) with the ``--path_to_cutadapt`` flag.
 
 Have a look a the files created.
 
