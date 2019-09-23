@@ -17,7 +17,7 @@ ln -s file1 link1
 
 Create a directory called ``FastQC``
 
-Run ``FastQC`` on your samples. (Remember that you can run any tool using ``-h`` to check how to run it):
+Run ``fastqc`` on your samples. (Remember that you can run any tool using ``-h`` to check how to run it):
 
 ```
 $FASTQ_HOME/fastqc -h
