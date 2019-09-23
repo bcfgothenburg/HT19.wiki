@@ -3,13 +3,13 @@
 
 ## PCR duplicates
 
-When dealing with variant calling, an important step is to identify possible PCR duplicates, this to remove any bias when we are doing the actual calling, for this use ``MarkDuplicates`` from ``$picard`` tools. Once you have your new BAM file, don't forget to index it.
+When dealing with variant calling, an important step is to identify possible PCR duplicates, this to remove any bias when we are doing the actual calling, for this use ``MarkDuplicates`` from ``picard`` tools. Once you have your new BAM file, don't forget to index it.
 
 ```
-java -jar $picard MarkDuplicates
+java -jar $PICARD_HOME/picard.jar MarkDuplicates
 ```
 
-Generate some metrics for the most recent BAM files from both samples either with ``$samtools`` (``flagstat`` and ``idxstats``) or ``$picard`` (``CollectAlignmentSummaryMetrics`` and ``BamIndexStats``). Run ``$multiqc`` in the Alignment directory and have a look at the report.
+Generate some metrics for the most recent BAM files from both samples either with ``$SAMTOOLS_HOME/samtools`` (``flagstat`` and ``idxstats``) or ``$PICARD_HOME/picard.jar`` (``CollectAlignmentSummaryMetrics`` and ``BamIndexStats``). Run ``$MULTIQC_HOME/multiqc`` in the Alignment directory and have a look at the report.
 
 >Q. How many duplicates do the samples have? Which sample has more sequencing reads?
 
@@ -21,7 +21,7 @@ For the variant calling we will use the ``HaplotypeCaller``, which is an SNP/ind
 caller that uses a Bayesian genotype likelihood model to estimate simultaneously
 the most likely genotypes and allele frequency in a population of N samples.
 
-Use **``$GenomeAnalysisTK``** with these flags (besides the required ones): 
+Use ``$GATK_HOME/GenomeAnalysisTK.jar`` with these flags (besides the required ones): 
 
 * -T HaplotypeCaller
 * -R $chr11_ref
@@ -30,7 +30,7 @@ Use **``$GenomeAnalysisTK``** with these flags (besides the required ones):
 
 
 ```
-java -jar $GenomeAnalysisTK -T HaplotypeCaller -h
+java -jar $GATK_HOME/GenomeAnalysisTK.jar -T HaplotypeCaller -h
 ```
 
 Inspect the VCF  file you just created and get familiar with its information.
@@ -39,10 +39,10 @@ Inspect the VCF  file you just created and get familiar with its information.
 How many SNPs do you have in each sample? Are there any
 insertions/deletions?
 
-Let's convert the VCF file into a tab delimited file. Use ``-T VariantsToTable`` from **``$GenomeAnalysisTK``** and add the following Filters:
+Let's convert the VCF file into a tab delimited file. Use ``-T VariantsToTable`` from ``$GATK_HOME/GenomeAnalysisTK.jar`` and add the following Filters:
 
 ```
--F CHROM -F POS -F ID -F REF -F ALT -F QUAL -F FILTER -F AC -GF GT -GF AD -GF DP
+-F CHROM -F POS -F ID -F REF -F ALT -F QUAL -F FILTER -GF AC -GF GT -GF AD -GF DP
 ```
 
 We will use this file later. Have a look and understand the output.
