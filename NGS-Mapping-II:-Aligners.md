@@ -20,19 +20,23 @@ Let's start by looking at the DNA data.
 This is a software package for mapping low-divergent sequences against a large reference genome. BWA-MEM, one of the three algorithms, is generally recommended for its higher speed and accuracy.
 
 The first step 
-is to create the index for our reference. This has to be done only once for each new reference genome and sometimes it is just a matter of downloading it from iGenomes, for example. Use ``bwa index``.
+is to create the index for our reference. This has to be done only once for each new reference genome and sometimes it is just a matter of downloading it from iGenomes, for example. Use **``$bwa_mem2 index``**.
 
-Then use ``bwa mem`` to do the mapping, you will get a SAM file as an output. Convert it to BAM format, sort it and index it. Use [``samtools``](http://samtools.sourceforge.net/) to do these manipulations (``view``, ``sort`` and ``index``). 
+Then use **``$bwa_mem2``** to do the mapping, you will get a BAM file as an output. Once you have the BAM file we need to sort it and index it. To do these manipulations we can use [``samtools``](http://samtools.sourceforge.net/). To have an overview of the different tools you can use, type:
 
-Now generate some statistics using ``samtools flagstat``, ``samtools idxstats`` . Save the output files so you can come back to them later.
+```
+$samtools 
+```
+
+Run the commands to ``sort`` and ``index`` and alignment and generate some statistics using ``flagstat`` and ``idxstats``. Save the output files so you can come back to them later.
 
 ## [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
 
 This is an ultrafast and memory-efficient tool for aligning sequencing reads to long reference sequences. It keeps its memory footprint small and supports gapped, local, and paired-end alignment modes. 
 
-Create the index for our reference by using ``bowtie2-build``
+Create the index for our reference by using **``$bowtie2-build``**
 
-Run ``bowtie2`` to map the reads, use ``samtools`` again to convert your alignment into BAM, then sort it, index it and generate ``flagstat`` and ``idxstats`` statistics.
+Run **``$bowtie2``** to map the reads, use **``$samtools``** again to ``sort`` and ``index`` your alignment. Generate ``flagstat`` and ``idxstats`` statistics.
 
 >Q. What are your conclusions when comparing these 2 algorithms? 
 
@@ -42,11 +46,11 @@ Now let's map the RNA data.
 
 This is a fast splice junction mapper for RNA-Seq reads, that uses Bowtie as a read aligner, then analyzes the mapping results to identify splice junctions between exons. 
 
-Here we don't need to create the genome index, since it uses Bowtie2, and we have already created it. So go ahead and run ``tophat2`` using the GTF file with known transcripts. A ``tophat_out`` directory will be created, where you can find the alignment file already in BAM format and some statistics.
+Here we don't need to create the genome index, since it uses Bowtie2, and we have already created it. So go ahead and run **``$tophat2``** using the GTF file with known transcripts. Have a look at the newly created files.
 
-Let's use [**picard tools**](http://broadinstitute.github.io/picard/) for sorting and indexing (``SortSam`` and ``BuildBamIndex``) the alignment file. But before, there is an extra step when using ``picard``, and that is to add some metadata to the alignment (``AddOrReplaceReadGroups``). Nowadays more tools are requiring this annotation to assure correct merging, processing and splitting of the data. So it is a good practice to have your data correctly annotated.
+Let's use the [**picard tools**](http://broadinstitute.github.io/picard/) for sorting and indexing (``SortSam`` and ``BuildBamIndex``) the alignment file. But before, there is an extra step when using ``picard``, and that is to add some metadata to the alignment (``AddOrReplaceReadGroups``). Nowadays more tools are requiring this annotation to assure correct merging, processing and splitting of the data. So it is a good practice to have your data correctly annotated.
 
-To run ``picard``:
+To run **``$picard``**:
 
 ```
 java -jar $picard program_name
@@ -70,7 +74,9 @@ STAR --runMode genomeGenerate --genomeDir Star --genomeFastaFiles chr21.fasta --
 
 Run the mapping using the GTF file with annotations. Several files will be created, the alignment metrics are stored in ``Log.final.out``. Besides, there are several flags within ``STAR`` that can help with the post processing of the alignment file (sort and index) on the fly. But you can also use ``picard`` for that, so you choose.
 
-Collect some metrics using **picard tools**. 
+Collect some metrics using ``picard tools``. 
+
+Remember that you can use ``multiqc`` if you want to compile all the results.
 
 >Q. What are your conclusions when comparing these 2 algorithms? Are the metrics from the program similar to those you calculated with samtools? 
 
