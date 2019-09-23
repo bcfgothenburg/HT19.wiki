@@ -27,12 +27,19 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
     ssh -X your_account@remote_server
 ```
 
-Set the environment:
+Set the environment by adding the following paths to your ``.bashrc`` file:
 
 ```
-   cp /home/teacher4/.bashrc .
-   source .bashrc
+SAMTOOLS_HOME=$bin/samtools-1.9/bin
+PICARD_HOME=$bin/picard.2.20.8.jar
+chr11_ref=/home/teacher4/db/chr11.fa
+TRIMGALORE_HOME=$bin/TrimGalore-0.6.4
+BWAMEM2_HOME=$bin/bwa-mem2-2.0pre1_x64-linux
+GATK_HOME=$bin/GATK_3.5/GenomeAnalysisTK.jar
+ANNOVAR_HOME=$bin/annovar_2018
+MULTIQC_HOME=$bin
 ```
+Don't forget to reload it using the ``source`` command.
 
 Copy and untar ``exome.tar.gz`` from ``/home/teacher4/``. Have a look at the different folders.
 
