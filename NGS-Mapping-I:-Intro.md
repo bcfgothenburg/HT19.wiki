@@ -17,6 +17,24 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
 
     ssh -X your_account@remote_server
 
+Set the environment by opening your .bashrc file in a text editor. Then copy the following paths (location of the programs we will be using):
+
+```
+chr11_ref=$bin/../db/chr11.fa
+BWAMEM2_HOME=$bin/bwa-mem2-2.0pre1_x64-linux/
+SAMTOOLS_HOME=$bin/samtools-1.9/bin/
+BOWTIE2_HOME=$bin/bowtie2-2.3.5.1-linux-x86_64
+TOPHAT2_HOME=$bin/tophat-2.1.1.Linux_x86_64
+STAR_HOME=$bin/STAR-2.7.2b/source
+PICARD_HOME=$bin/picard.2.20.8.jar
+MULTIQC_HOME=$bin
+```
+
+When you have modified your ``.bashrc`` file, reload it with this command (this needs to be done in every open terminal window):
+
+```
+source .bashrc
+```
 
 ***
 ### Next: [Mapping II: Aligners](https://github.com/bcfgothenburg/HT19/wiki/NGS-Mapping-II:-Aligners)
