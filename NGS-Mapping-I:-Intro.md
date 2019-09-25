@@ -26,7 +26,7 @@ SAMTOOLS_HOME=$bin/samtools-1.9/bin
 BOWTIE2_HOME=$bin/bowtie2-2.3.5.1-linux-x86_64
 TOPHAT2_HOME=$bin/tophat-2.1.1.Linux_x86_64
 STAR_HOME=$bin/STAR-2.7.2b/source
-PICARD_HOME=$bin/picard.2.20.8.jar
+PICARD_HOME=$bin
 MULTIQC_HOME=$bin
 ```
 
