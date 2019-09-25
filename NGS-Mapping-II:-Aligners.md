@@ -3,7 +3,7 @@
 
 Remember that depending on the type of data, there will be a better suited mapper. For instance, for DNA sequencing, **bowtie2** and **bwa** are two of the most used short read aligners. While bowtie2 is faster, bwa is more sensitive.
 
-Copy ``chr21_dna_R1.fastq.gz``, ``chr21_dna_R2.fastq``, ``chr21_rna_R1.fastq.gz``, ``chr21_rna_R2.fastq`` to your ``Fastq`` directoy, from  ``/home/teacher3/Fastq``, if you don't have them already.
+Copy ``chr21_dna_R1.fastq.gz``, ``chr21_dna_R2.fastq.gz``, ``chr21_rna_R1.fastq.gz``, ``chr21_rna_R2.fastq.gz`` to your ``Fastq`` directoy, from  ``/home/teacher3/Fastq``, if you don't have them already.
 
 Create a directory called ``Mappers`` and  save all the results of this practical there.
 
