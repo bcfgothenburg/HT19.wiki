@@ -33,7 +33,7 @@ Create a directory called ``db``, follow the following steps within that directo
 
 Now that we have all the data needed, we need to tell ``fastq_screen`` where it can find the indexes. Copy the ``fastq_screen.conf.example`` from ``/home/teacher3/doctos``. Have a look and modify the following:
 
-* Set the ``BOWTIE2`` line to ``/usr/local/bin/bowtie2``, uncomment the line
+* Set the ``BOWTIE2`` line to ``/home/marcela/bin/bowtie2-2.3.5.1-linux-x86_64/bowtie2``, uncomment the line
 * Set the ``THREADS 8`` line  to ``1``, though this make things quicker, we may overload the server!
 * Set the ``DATABASE Human`` to: see [table](https://docs.google.com/spreadsheets/d/14fhvwTuoLlJ3kkyyTQUgOBhed9Ugzh8COOuXxisKGu8/edit?usp=sharing), uncomment the line
 * Set the ``DATABASE Mouse`` to: see [table](https://docs.google.com/spreadsheets/d/14fhvwTuoLlJ3kkyyTQUgOBhed9Ugzh8COOuXxisKGu8/edit?usp=sharing), uncomment the line
