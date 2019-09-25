@@ -27,7 +27,7 @@ Have a look a the files created.
 This is a wrapper for quality and adapter trimming, and makes use of ``cutadapt`` and ``fastqc`` on the fly.
 
 Create a directory called ``Filter_galore`` and save the results from this section there.
-Run $TRIMGALORE_HOME/trim_galore with the following flags: ``--fastqc`` flag so you get the FastQC plots and ``--path_to_cutadapt`` which specifies the path to our ``cutadapt`` installation (defined in the ``.bashrc`` as ``$CUTADAPT_HOME``).
+Run $TRIMGALORE_HOME/trim_galore with the ``--fastqc`` flag so you get the FastQC plots.
 
 Have a look a the files created.
 
