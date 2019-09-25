@@ -11,7 +11,7 @@ Start by running through the analysis for one of the samples, and save all comma
 Use ``picard tools`` to update the readgroup information in the tumor and normal bam files. ``Picard`` is a java program and ``AddOrReplaceReadGroups`` is started like this:
 
 ```
-java -jar $PICARD_HOME/picard.jar AddOrReplaceReadGroups.jar
+java -jar $PICARD_HOME/picard.jar AddOrReplaceReadGroups
 ```
 
 When you start the program without input parameters as above, you will be provided with a help page that describes how to use the program and which parameter options that are available.
@@ -19,7 +19,7 @@ When you start the program without input parameters as above, you will be provid
 Run ``AddOrReplaceReadGroups`` for the tumor and the normal ``bam`` files separately, and specify the parameter options listed below (please replace ``sampleid`` with ``HCC1143`` or ``HCC1954``, and ``normal`` with ``tumor`` as appropriate). It is a good practice to give the output file a name that shows how it was created, for example adding ``RG`` to the original file name.
 
 ```
-java -jar $PICARD_HOME/picard.jar AddOrReplaceReadGroups.jar \
+java -jar $PICARD_HOME/picard.jar AddOrReplaceReadGroups \
 INPUT=sampleid.normal.bam \
 OUTPUT=sampleid.normal.RG.bam \
 RGID=sampleid.normal \
