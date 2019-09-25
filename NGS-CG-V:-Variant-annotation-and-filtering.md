@@ -15,7 +15,8 @@ $ANNOVAR_HOME/table_annovar.pl -buildver hg19 \
    -protocol refGene,exac03,cosmic70 \
    -operation g,f,f \
    -nastring . \
-   -vcfinput sampleid.mutect.somatic.vcf $ANNOVAR_HOME/humandb/
+   -vcfinput sampleid.mutect.somatic.vcf \
+   $ANNOVAR_HOME/humandb/
 ```
 
 Where:
