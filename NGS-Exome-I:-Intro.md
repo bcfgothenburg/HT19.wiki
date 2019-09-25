@@ -31,11 +31,11 @@ Set the environment by adding the following paths to your ``.bashrc`` file:
 
 ```
 SAMTOOLS_HOME=$bin/samtools-1.9/bin
-PICARD_HOME=$bin/picard.2.20.8.jar
+PICARD_HOME=$bin
 chr11_ref=/home/teacher4/db/chr11.fa
 TRIMGALORE_HOME=$bin/TrimGalore-0.6.4
 BWAMEM2_HOME=$bin/bwa-mem2-2.0pre1_x64-linux
-GATK_HOME=$bin/GATK_3.5/GenomeAnalysisTK.jar
+GATK_HOME=$bin/GATK_3.5
 ANNOVAR_HOME=$bin/annovar_2018
 MULTIQC_HOME=$bin
 ```
