@@ -28,10 +28,6 @@ Create such matrix. Hint: you can use a combination of ``paste`` and ``cut`` can
 >Q11. What are the dimensions of your matrix? 
 
 
-**NOTE: If you want to perform the analysis of this dataset (using a simple design: control vs disease, for instance), you can follow [this copy/paste](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-III:-Differential-expression-analysis) instructions or [these more open](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-III-:Install-and-load-packages) instructions. Do this as an _OPTIONAL task at the end of the session._**
-
-Now let's explore paired data and time series analysis.
-
 ***
 ### Next: [RNAseq V: Paired DE analysis](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-V:-Paired-DE-analysis)
 ### Previous: [RNAseq III: Alignment QC](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-III:-Alignment-QC)
