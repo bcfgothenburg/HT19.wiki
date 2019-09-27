@@ -72,8 +72,8 @@ Another useful metric is to know where the reads have mapped. Since RNAseq data 
 
 ***
 ### Next: [RNAseq IV: Gene quantification](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-IV:-Gene-quantification)
-### Previous: [RNAseq II: Gene counts data](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-II:-Gene-counts-data)
-***
+### Previous: [RNAseq I: Intro](https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-I:-Intro)
+https://github.com/bcfgothenburg/HT19/wiki/NGS-RNAseq-I:-Intro***
 
 _Developed by Sanna Abrahamsson, 2018._
 
