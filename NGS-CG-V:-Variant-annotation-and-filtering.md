@@ -1,7 +1,7 @@
 ### Course: Analysis of next generation sequencing data (F19H0079)
 <hr>
 
-``Annovar`` is distributed as a set of perl scripts and data files. Use ``table_annovar.pl`` to link the somatic variants detected in your sample to genes in the ``refGene`` database, mutations in the ``Cosmic70`` database and mutations in the ``Exac03`` database. If you start the script without input parameters like this:
+``Annovar`` is distributed as a set of perl scripts and data files. Use ``table_annovar.pl`` to link the somatic variants detected in your sample to genes in the ``refGene`` database, mutations in the ``Cosmic70`` database and mutations in the ``Exac03`` database and some programs for prediction of effect of the variant. If you start the script without input parameters like this:
 
 ```
 $ANNOVAR_HOME/table_annovar.pl 
@@ -12,8 +12,8 @@ you will be provided with help on how to use the script. Please use the followin
 ```
 $ANNOVAR_HOME/table_annovar.pl -buildver hg19 \
    -out sampleid \
-   -protocol refGene,exac03,cosmic70 \
-   -operation g,f,f \
+   -protocol refGene,exac03,cosmic70,ljb26_all,1000g2015aug_all,clinvar_20180603 \
+   -operation g,f,f,f,f \
    -nastring . \
    -vcfinput sampleid.mutect.somatic.vcf \
    $ANNOVAR_HOME/humandb/
@@ -32,7 +32,7 @@ Where:
 
 >Q12. Is any of the filtered somatic variant present in both the ``Cosmic70`` and ``Exac03`` databases? In which genes?
 
->Q13. Both samples ``HCC1143`` and ``HCC1954`` should have a non-synonymous somatic mutation(s) in exon(s) of the ``TP53`` gene. Based on the chemical properties of the aminoacids, would you expect this change to be a damaging to the protein?
+>Q13. Both samples ``HCC1143`` and ``HCC1954`` should have a non-synonymous somatic mutation(s) in exon(s) of the ``TP53`` gene. Based on the different predictions, would you expect this change to be a damaging to the protein?
 
 >Q14. How many reads of the ``TP53`` mutations supports the alternative and reference alleles respectively in your sample? Please visualize this by looking at the mutation in ``IGV``.
 
@@ -47,4 +47,3 @@ Now, let's look at the effect of normal contamination.
 ### Previous: [NGS CG IV: Visualization](https://github.com/bcfgothenburg/HT19/wiki/NGS-CG-IV:-Visualization)
 ***
 _Revised by Marcela Dávila and Katarina Truvé, 2019._
-
