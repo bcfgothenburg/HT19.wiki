@@ -12,7 +12,7 @@ you will be provided with help on how to use the script. Please use the followin
 ```
 $ANNOVAR_HOME/table_annovar.pl -buildver hg19 \
    -out sampleid \
-   -protocol refGene,exac03,cosmic70,ljb26_all,1000g2015aug_all,clinvar_20180603 \
+   -protocol refGene,exac03,cosmic70,ljb26_all,clinvar_20180603 \
    -operation g,f,f,f,f \
    -nastring . \
    -vcfinput sampleid.mutect.somatic.vcf \
