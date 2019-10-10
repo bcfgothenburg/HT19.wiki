@@ -27,7 +27,7 @@ The names of the samples in the ``vcf`` files reflect the fraction of normal and
 Now let's look at the distribution of alternative allele frequencies over all detected mutations, and see how it is affected by normal contamination in the tumor sample. In this situation, the alternative allele frequency is defined as:
 
 ```
-alt allele frequency = (number of reads supporting the alternative allele)/(number of reads supporting the reference allele)
+alt allele frequency = (number of reads supporting the alternative allele)/(number of total reads)
 ```
 
 Use the python script ``vcf2freq.py`` available in ``$scripts_dir`` to plot the distribution of alternative allele frequencies for all mutations in the six samples. The script generates a ``pdf`` file with plots of alternative allele frequency distributions for all samples in the input ``vcf``, both in the form of box plots and as histograms. ``vcf2freq.py`` is started like this:
