@@ -49,6 +49,7 @@ plotPCA( vsd, intgroup = c( "patient", "treatment"))
 You can customize the PCA plot, to better visualize the different samples:
 
 ```r
+library(ggplot2)
 pcaData <- plotPCA(vsd, intgroup=c("treatment", "patient"), returnData=TRUE)
 percentVar <- round(100 * attr(pcaData, "percentVar"))
 ggplot(pcaData, aes(PC1, PC2, color=treatment, shape=patient)) +
@@ -66,6 +67,7 @@ sampleDistMatrix <- as.matrix(sampleDists)
 rownames(sampleDistMatrix) <- paste(dsp$treatment, dsp$patient, sep="-")
 colnames(sampleDistMatrix) <- NULL
 colors <- colorRampPalette( rev(brewer.pal(9, "Blues")) )(255)
+library(pheatmap)
 pheatmap(sampleDistMatrix,
          clustering_distance_rows=sampleDists,
          clustering_distance_cols=sampleDists,
