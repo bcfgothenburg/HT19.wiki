@@ -17,7 +17,7 @@ Extract all mapped read from chr5 and save it as ``SRS308866_chr5_Aligned.sorted
 
 From the unmapped file extract the sequence from the read ``ERR1523942.2270759``
 
->Q2. Why didn't this sequence mapped to our reference genome? Hint: Use [blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome) to identify the origin of this sequence. Select the ``nr`` database. 
+>Q2. Why didn't this sequence mapped to our reference genome? Hint: Use blastn to identify the origin of this sequence. Full blastn database is found here ``/home/teacher5/db_nt_2019/nt``. You need to save the unmapped read as a fasta file and input it as a query in the search. Read more about blastn by typing ``blastn -h`` in the terminal.  
 
 ### Understanding CIGAR string
 
