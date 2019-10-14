@@ -7,9 +7,9 @@ We can also use [samtools](http://www.htslib.org/doc/samtools.html) to inspect a
 
 ### Extracting reads
 
-Use ``samtools view`` with the flag for filter ``-f`` to extract all the unmapped reads from the ``Ctrl1Aligned.sortedByCoord.out.bam`` and save to a new file. You can use [this](https://broadinstitute.github.io/picard/explain-flags.html) page to find the correct value to ``-f``. The flag values are found in the second column in the alignment file and contains the properties of the different reads (mapped, unmapped, first in pair, mapping strain etc).  
+Use ``samtools view`` with the flag for filter ``-f`` to extract all the unmapped reads from the ``SRS308866_Aligned.sortedByCoord.out.bam`` in /home/teacher5 and save to a new file. You can use [this](https://broadinstitute.github.io/picard/explain-flags.html) page to find the correct value to ``-f``. The flag values are found in the second column in the alignment file and contains the properties of the different reads (mapped, unmapped, first in pair, mapping strain etc).  
 
-Extract all mapped read from chr5 and save it as ``Ctrl1Aligned_chr5.sortedByCoord.out.bam``. Don't forget to create the corresponding index file.
+Extract all mapped read from chr5 and save it as ``SRS308866_chr5_Aligned.sortedByCoord.out.bam``. Don't forget to create the corresponding index file.
 
 >Q1. How many unmapped reads did you have? How many reads are mapped to chr5? 
 
