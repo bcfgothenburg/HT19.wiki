@@ -15,7 +15,7 @@ Extract all mapped read from chr5 and save it as ``SRS308866_chr5_Aligned.sorted
 
 ### Investigating unmapped reads
 
-From the unmapped file extract the one unmapped sequence. 
+From the unmapped file extract one unmapped sequence. 
 
 >Q2. Why didn't this sequence mapped to our reference genome? Hint: Use blastn to identify the origin of this sequence. Full blastn database is found here ``/home/teacher5/db_nt_2019/nt``. You need to save the unmapped read as a fasta file and input it as a query in the search. Read more about blastn by typing ``blastn -h`` in the terminal.  
 
