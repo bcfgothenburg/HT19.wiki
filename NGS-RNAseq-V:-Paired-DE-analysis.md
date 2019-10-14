@@ -65,7 +65,7 @@ sampleDists <- dist(t(assay(vsd)))
 library("RColorBrewer")
 sampleDistMatrix <- as.matrix(sampleDists)
 rownames(sampleDistMatrix) <- paste(dst$treatment, dst$patient, sep="-")
-colnames(sampleDistMatrix) <- NULL
+colnames(sampleDistMatrix) <- rownames(sampleDistMatrix)
 colors <- colorRampPalette( rev(brewer.pal(9, "Blues")) )(255)
 library(pheatmap)
 pheatmap(sampleDistMatrix,
