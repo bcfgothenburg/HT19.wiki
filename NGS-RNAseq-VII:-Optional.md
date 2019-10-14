@@ -35,7 +35,7 @@ Here you can find an ``S``, which stands for soft clipping. Soft clipping happen
 
 ## Visualization with IGV 
 
-Load ``Ctrl1Aligned_chr5.sortedByCoord.out.bam`` into [IGV](http://software.broadinstitute.org/software/igv/). Make sure that you have the alignment file and the indexed file in the same folder.
+Load ``SRS308866_chr5_Aligned.sortedByCoord.out.bam`` into [IGV](http://software.broadinstitute.org/software/igv/). Make sure that you have the alignment file and the indexed file in the same folder.
 
 >Q4. Is the alignment stranded or not? Does it agree with what you found using the ``infer_experiment.py`` script? 
 
