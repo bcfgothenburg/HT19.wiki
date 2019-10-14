@@ -20,7 +20,7 @@ Create a directory called ``FastQC``
 Run ``fastqc`` on your samples. (Remember that you can run any tool using ``-h`` to check how to run it):
 
 ```
-$FASTQ_HOME/fastqc -h
+$FASTQC_HOME/fastqc -h
 ```
 Once you are done, inspect the ``html`` files and fill in this [table](https://docs.google.com/spreadsheets/d/14fhvwTuoLlJ3kkyyTQUgOBhed9Ugzh8COOuXxisKGu8/edit?usp=sharing).
 
