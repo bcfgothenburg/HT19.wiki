@@ -64,7 +64,7 @@ Another way to visualize the clustering of the samples is by applying the ``dist
 sampleDists <- dist(t(assay(vsd)))
 library("RColorBrewer")
 sampleDistMatrix <- as.matrix(sampleDists)
-rownames(sampleDistMatrix) <- paste(dsp$treatment, dsp$patient, sep="-")
+rownames(sampleDistMatrix) <- paste(dst$treatment, dst$patient, sep="-")
 colnames(sampleDistMatrix) <- NULL
 colors <- colorRampPalette( rev(brewer.pal(9, "Blues")) )(255)
 library(pheatmap)
