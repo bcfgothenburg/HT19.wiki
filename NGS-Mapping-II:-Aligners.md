@@ -21,9 +21,9 @@ This is a software package for mapping low-divergent sequences against a large r
 
 The first step is to create the index for our reference. This has to be done only once for each new reference genome and sometimes it is just a matter of downloading it from iGenomes, for example. 
 
-Run ``$BWAMEM2_HOME/bwa_mem2 index`` to create the index of our reference:``chr21.fasta``
+Run ``$BWAMEM2_HOME/bwa-mem2 index`` to create the index of our reference:``chr21.fasta``
 
-Then use ``$BWAMEM2_HOME/$bwa_mem2 mem`` to do the mapping, using the flags you consider important. 
+Then use ``$BWAMEM2_HOME/$bwa-mem2 mem`` to do the mapping, using the flags you consider important. 
 
 You will get a BAM file as an output. Once you have the BAM file we need to sort it and index it. To do these manipulations we can use [``samtools``](http://samtools.sourceforge.net/). To have an overview of the different tools you can use, type:
 
