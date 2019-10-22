@@ -88,7 +88,7 @@ Open the ``all.counts`` file and inspect its content.
 
 
 ***
-### Next: [Smart-seq2-III: Setting up R](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-III:-Setting-up-R)
+### Next: [Smart-seq2-III: Setting up R](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-III:-Setting-up-R)
 
 ### Previous: [Smart-seq2-I: Intro](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-I:-Intro)
 ***
