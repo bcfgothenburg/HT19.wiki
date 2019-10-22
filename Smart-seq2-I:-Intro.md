@@ -19,14 +19,14 @@ You can download the required files from the [GU-box](https://gubox.box.com/s/5x
 
 During this exercise we will cover:
 
-* [From QC to gene counts](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-II:-From-QC-to-gene-counts)
-* [Setting up R](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-III:-Setting-up-R)
-* [Data pre processing](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-IV:-Data-pre-processing)
-* [QC metrics](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-V:-QC-metrics)
-* [Outliers detection](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-VI:-Outliers-detection)
-* [Gene level expression metrics](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-VII:-Gene-level-expression-metrics)
-* [Normalization](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-VIII:-Normalization)
-* [Visualization](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-IX:-Visualization)
+* [From QC to gene counts](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-II:-From-QC-to-gene-counts)
+* [Setting up R](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-III:-Setting-up-R)
+* [Data pre processing](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-IV:-Data-pre-processing)
+* [QC metrics](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-V:-QC-metrics)
+* [Outliers detection](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-VI:-Outliers-detection)
+* [Gene level expression metrics](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-VII:-Gene-level-expression-metrics)
+* [Normalization](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-VIII:-Normalization)
+* [Visualization](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-IX:-Visualization)
 
 
 
