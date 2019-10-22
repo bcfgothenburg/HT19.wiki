@@ -33,4 +33,4 @@ During this exercise we will cover:
 ***
 ### Next: [Smart-seq2-II: From QC to gene counts](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-II:-From-QC-to-gene-counts)
 
-### Home: [Single-cell tumor biology and tumor heterogeneity (SB00027)](https://github.com/bcfgothenburg/HT18/wiki/scRNAseq)
+### Home: [Single-cell tumor biology and tumor heterogeneity (SB00027)](https://github.com/bcfgothenburg/HT19/wiki/scRNAseq)
