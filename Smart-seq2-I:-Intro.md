@@ -1,4 +1,4 @@
-### Course: HT18 Single-cell tumor biology and tumor heterogeneity (SB00027)
+### Course: HT19 Single-cell tumor biology and tumor heterogeneity (SB00027)
 <hr>
 
 The aim with this practical is to introduce you to some R packages for the analysis of single cell RNAseq data (scRNAseq). In this section we will work with Smart-Seq2 data derived from single cells progressing through the cell cycle without prior syncrhonization. You can find more information about this study [here](https://www.sciencedirect.com/science/article/pii/S002228361730493X).
