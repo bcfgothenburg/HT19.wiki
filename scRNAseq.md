@@ -3,6 +3,6 @@
 
 Exercises for the scRNA-seq analysis:
 
-  * [Smart-seq2 example](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-I:-Intro) 
+  * [Smart-seq2 example](https://github.com/bcfgothenburg/HT19/wiki/Smart-seq2-I:-Intro) 
   * [10X Optional](https://github.com/bcfgothenburg/HT18/wiki/10x-analysis-using-Seurat) 
  
