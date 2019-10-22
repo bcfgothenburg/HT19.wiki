@@ -1,4 +1,4 @@
-### Course: HT18 Single-cell tumor biology and tumor heterogeneity (SB00027)
+### Course: HT19 Single-cell tumor biology and tumor heterogeneity (SB00027)
 <hr>
 
 Now let's look at some general metrics, cell quality and cell classification. 
