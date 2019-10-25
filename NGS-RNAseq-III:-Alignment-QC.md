@@ -26,7 +26,7 @@ for i in /home/teacher5/rnaseq/Alignment/*; do ln -s $i Alignment/; done
 [samtools](http://www.htslib.org/doc/samtools.html) is a great tool to gather the alignment statistics. 
 
 Go into your ``Alignment`` directory. 
-Create ``index`` files, ``flagstat`` files and ``idxstat`` files for each sample. Remember that we can use a _**loop**_ to run a command on multiple samples. See below how you can do it for the ``flagstat`` command and try loop the ``index`` and the ``idxstat`` commands as well. 
+Create ``index`` files, ``flagstat`` files and ``idxstats`` files for each sample. Remember that we can use a _**loop**_ to run a command on multiple samples. See below how you can do it for the ``flagstat`` command and try loop the ``index`` and the ``idxstat`` commands as well. 
 
 ```
 for i in  *.bam; do $SAMTOOLS_HOME/samtools flagstat $i > ${i%.bam}.flagstat; done
