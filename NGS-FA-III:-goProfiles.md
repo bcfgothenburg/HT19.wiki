@@ -95,7 +95,9 @@ profiles_merged <- mergeProfilesLists(profile_down,
                                       profile_up, 
                                       profNames = c("down","up"))
 
-printProfiles(profiles_merged, percentage=TRUE, labelWidth=50, legendText=c("up","down"))
+printProfiles(profiles_merged, percentage=TRUE)
+
+plotProfiles(profiles_merged, percentage=TRUE, labelWidth=50, legendText=c("up","down"))
 ```
 
 > Q. What does the ``percentage`` mean? Hint: read the documentation at ``?printProfiles``
