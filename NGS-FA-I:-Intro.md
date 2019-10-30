@@ -33,7 +33,7 @@ These are the samples used:
 You can find the article [here](https://academic.oup.com/jid/article-lookup/doi/10.1093/infdis/jiw446).
 	
 
-Download ``VL_vs_Ctrl_deseq.txt`` (typical output from a DESeq2 analysis) from the server under ``/home/teacher5/rnaseq/DE/`` and save it to your local computer.
+Download ``VL_vs_Ctrl_DE.txt`` (typical output from a DESeq2 analysis) from the server under ``/home/teacher5/rnaseq/DE/`` and save it to your local computer.
 
 <!-- scp teacher11@rudy.biomedicine.gu.se:/home/teacher11/rnaseq/DE/* .-->
 
