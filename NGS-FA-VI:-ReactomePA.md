@@ -30,7 +30,7 @@ head(res_sig_ePA)
 >Q. How many enriched pathways were found? Hint: use the following expression, since it's a little tricky to get this info:
 
 ```r
-table(res_ePA@result[["p.adjust"]]<0.01)
+table(res_sig_ePA@result[["p.adjust"]]<0.01)
 ```
 
 Now some visualization. Here we will generate several types of graphs that have been re implemented within ``ReactomePA``, documentation [here](https://bioconductor.org/packages/devel/bioc/manuals/enrichplot/man/enrichplot.pdf). Feel free to play with the different arguments we use in the practical.
