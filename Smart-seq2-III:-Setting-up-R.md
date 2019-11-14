@@ -27,6 +27,8 @@ require("SingleCellExperiment")
 require("scater")
 library("scales")
 library("scran")
+library("destiny")
+library("Rtsne")
 
 # In case you need to install them
 
