@@ -6,7 +6,7 @@ Most of these exercises are based on: [Unix Tutorial](http://www.ee.surrey.ac.uk
 
 Open a Terminal (Mac users) or MobaXterm (Windows users). Connect to the server using the account name and password handed in during the practical. Use the program ``ssh``:
 
-    ssh -X your_account@server_address
+    ssh -Y your_account@server_address
 
 Now let's practice some commands. 
 
